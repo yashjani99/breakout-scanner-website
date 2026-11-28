@@ -1,7 +1,7 @@
 {
   "market": "Switzerland (SIX)",
   "currency": "CHF",
-  "generated_at": "2026-11-28T00:28:34.383975+00:00",
+  "generated_at": "2026-11-28T22:43:58.321353+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,23 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "28-11-2026",
+          "Stock": "HOLN",
+          "CMP": 76.06,
+          "30 DMA": 71.67,
+          "50 DMA": 69.2,
+          "200 DMA": 70.64,
+          "200 DMA Dist %": 7.67,
+          "SL": 72.54,
+          "T1": 83.1,
+          "T2": 86.62,
+          "T3": 93.66,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -36,7 +52,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "28-11-2026",
+          "Stock": "SREN",
+          "CMP": 154.25,
+          "Monthly RSI": 68.9,
+          "Weekly RSI": 68.2,
+          "Signal Date": "19-11-2026",
+          "Entry": 149.5,
+          "SL": 147.3,
+          "T1 (RSI 60 Est.)": 156.45,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
