@@ -1,7 +1,7 @@
 {
   "market": "Brazil (B3)",
   "currency": "BRL",
-  "generated_at": "2026-11-28T02:50:28.961327+00:00",
+  "generated_at": "2026-11-29T01:27:02.601645+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "ABEV3",
           "CMP": 16.26,
           "30 DMA": 15.89,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "WEGE3",
           "CMP": 49.87,
           "30 DMA": 48.93,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "SUZB3",
           "CMP": 51.98,
           "30 DMA": 50.67,
