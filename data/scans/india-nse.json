@@ -1,7 +1,7 @@
 {
   "market": "India (NSE)",
   "currency": "INR",
-  "generated_at": "2026-11-28T18:25:35.940490+00:00",
+  "generated_at": "2026-11-29T18:51:43.841581+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "IOC",
           "CMP": 144.21,
           "30 DMA": 138.83,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "CANBK",
           "CMP": 131.11,
           "30 DMA": 125.34,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "SUNPHARMA",
           "CMP": 1899.9,
           "30 DMA": 1819.84,
@@ -67,7 +67,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "LT",
           "CMP": 4108.5,
           "30 DMA": 3947.03,
@@ -82,7 +82,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "FORCEMOT",
           "CMP": 20179.0,
           "30 DMA": 18523.73,
@@ -97,7 +97,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "RELIANCE",
           "CMP": 1382.6,
           "30 DMA": 1283.26,
@@ -112,7 +112,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "HINDPETRO",
           "CMP": 386.0,
           "30 DMA": 367.23,
@@ -127,7 +127,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "CIPLA",
           "CMP": 1439.9,
           "30 DMA": 1382.1,
@@ -142,7 +142,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "HDFCAMC",
           "CMP": 2706.0,
           "30 DMA": 2508.58,
@@ -157,7 +157,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "TATACONSUM",
           "CMP": 1155.0,
           "30 DMA": 1059.21,
@@ -172,7 +172,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "BANKBARODA",
           "CMP": 274.9,
           "30 DMA": 254.03,
@@ -187,7 +187,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "ITC",
           "CMP": 304.7,
           "30 DMA": 278.71,
@@ -202,7 +202,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "CHOLAFIN",
           "CMP": 1802.0,
           "30 DMA": 1698.38,
@@ -217,7 +217,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "DIXON",
           "CMP": 13138.0,
           "30 DMA": 12369.17,
@@ -232,7 +232,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "UNITDSPR",
           "CMP": 1476.2,
           "30 DMA": 1385.23,
@@ -247,7 +247,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "INDIANB",
           "CMP": 929.85,
           "30 DMA": 890.88,
@@ -262,7 +262,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "GODREJPROP",
           "CMP": 1943.0,
           "30 DMA": 1736.61,
@@ -277,7 +277,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "SBIN",
           "CMP": 1123.9,
           "30 DMA": 1031.89,
@@ -292,7 +292,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "KFINTECH",
           "CMP": 989.0,
           "30 DMA": 902.0,
@@ -307,7 +307,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "BAJFINANCE",
           "CMP": 1080.0,
           "30 DMA": 1022.87,
@@ -322,7 +322,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "TCS",
           "CMP": 2572.5,
           "30 DMA": 2464.92,
@@ -337,7 +337,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "ABCAPITAL",
           "CMP": 410.3,
           "30 DMA": 388.96,
@@ -352,7 +352,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "HDFCBANK",
           "CMP": 857.25,
           "30 DMA": 760.8,
@@ -367,7 +367,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "HCLTECH",
           "CMP": 1424.1,
           "30 DMA": 1395.65,
@@ -382,7 +382,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "CDSL",
           "CMP": 1453.0,
           "30 DMA": 1335.05,
@@ -397,7 +397,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "BANKINDIA",
           "CMP": 162.5,
           "30 DMA": 143.92,
@@ -412,7 +412,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "IDFCFIRSTB",
           "CMP": 86.8,
           "30 DMA": 78.63,
@@ -427,7 +427,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "BSE",
           "CMP": 3945.0,
           "30 DMA": 3631.49,
@@ -442,7 +442,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "TRENT",
           "CMP": 3273.0,
           "30 DMA": 3051.4,
@@ -457,7 +457,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "INDIGO",
           "CMP": 5659.6,
           "30 DMA": 5156.33,
@@ -472,7 +472,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "PERSISTENT",
           "CMP": 6320.0,
           "30 DMA": 5968.32,
@@ -487,7 +487,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "LODHA",
           "CMP": 1251.8,
           "30 DMA": 1119.3,
@@ -502,7 +502,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "RADICO",
           "CMP": 4646.6,
           "30 DMA": 4452.52,
@@ -534,7 +534,7 @@
       ],
       "rows": [
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "TORNTPHARM",
           "CMP": 5034.0,
           "Monthly RSI": 71.6,
