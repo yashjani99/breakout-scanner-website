@@ -1,7 +1,7 @@
 {
   "market": "France (Euronext Paris)",
   "currency": "EUR",
-  "generated_at": "2026-11-28T22:39:06.297513+00:00",
+  "generated_at": "2026-11-29T22:57:34.680944+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "VIE",
           "CMP": 34.98,
           "30 DMA": 33.57,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "BN",
           "CMP": 68.78,
           "30 DMA": 66.39,
