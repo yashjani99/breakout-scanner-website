@@ -1,7 +1,7 @@
 {
   "market": "United Kingdom (LSE)",
   "currency": "GBP",
-  "generated_at": "2026-11-28T22:38:14.638238+00:00",
+  "generated_at": "2026-11-29T22:56:31.217543+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "BATS",
           "CMP": 4599.0,
           "30 DMA": 4519.97,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "ULVR",
           "CMP": 5040.0,
           "30 DMA": 4923.82,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "EXPN",
           "CMP": 3089.0,
           "30 DMA": 2965.07,
@@ -67,7 +67,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "REL",
           "CMP": 3100.0,
           "30 DMA": 2997.7,
@@ -99,7 +99,7 @@
       ],
       "rows": [
         {
-          "Date": "28-11-2026",
+          "Date": "29-11-2026",
           "Stock": "IMB",
           "CMP": 3495.0,
           "Monthly RSI": 63.1,
