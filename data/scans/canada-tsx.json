@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2026-12-01T10:07:46.167453+00:00",
+  "generated_at": "2026-12-02T16:58:24.215770+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,47 +22,32 @@
       ],
       "rows": [
         {
-          "Date": "01-12-2026",
+          "Date": "02-12-2026",
           "Stock": "RCI-B",
-          "CMP": 50.25,
-          "30 DMA": 47.69,
-          "50 DMA": 46.47,
-          "200 DMA": 48.82,
-          "200 DMA Dist %": 2.94,
+          "CMP": 50.6,
+          "30 DMA": 48.05,
+          "50 DMA": 46.58,
+          "200 DMA": 48.81,
+          "200 DMA Dist %": 3.67,
           "SL": 48.28,
-          "T1": 54.19,
-          "T2": 56.16,
-          "T3": 60.1,
+          "T1": 55.24,
+          "T2": 57.56,
+          "T3": 62.2,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         },
         {
-          "Date": "01-12-2026",
+          "Date": "02-12-2026",
           "Stock": "TRP",
-          "CMP": 92.0,
-          "30 DMA": 89.36,
-          "50 DMA": 87.41,
-          "200 DMA": 88.42,
-          "200 DMA Dist %": 4.05,
+          "CMP": 95.07,
+          "30 DMA": 89.82,
+          "50 DMA": 87.83,
+          "200 DMA": 88.53,
+          "200 DMA Dist %": 7.39,
           "SL": 85.86,
-          "T1": 104.28,
-          "T2": 110.42,
-          "T3": 122.7,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "01-12-2026",
-          "Stock": "CNR",
-          "CMP": 181.24,
-          "30 DMA": 177.51,
-          "50 DMA": 174.18,
-          "200 DMA": 163.65,
-          "200 DMA Dist %": 10.75,
-          "SL": 175.34,
-          "T1": 193.04,
-          "T2": 198.94,
-          "T3": 210.74,
+          "T1": 113.49,
+          "T2": 122.7,
+          "T3": 141.12,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -82,7 +67,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "02-12-2026",
+          "Stock": "POW",
+          "CMP": 96.05,
+          "Monthly RSI": 77.7,
+          "Weekly RSI": 60.9,
+          "Signal Date": "20-11-2026",
+          "Entry": 93.25,
+          "SL": 89.79,
+          "T1 (RSI 60 Est.)": 100.17,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
