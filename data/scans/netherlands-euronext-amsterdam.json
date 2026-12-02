@@ -1,7 +1,7 @@
 {
   "market": "Netherlands (Euronext Amsterdam)",
   "currency": "EUR",
-  "generated_at": "2026-12-01T07:37:45.635737+00:00",
+  "generated_at": "2026-12-02T14:23:22.075309+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,38 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "02-12-2026",
+          "Stock": "AD",
+          "CMP": 35.45,
+          "30 DMA": 34.38,
+          "50 DMA": 33.43,
+          "200 DMA": 35.31,
+          "200 DMA Dist %": 0.41,
+          "SL": 34.19,
+          "T1": 37.97,
+          "T2": 39.23,
+          "T3": 41.75,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "02-12-2026",
+          "Stock": "AKZA",
+          "CMP": 65.48,
+          "30 DMA": 61.82,
+          "50 DMA": 60.03,
+          "200 DMA": 56.61,
+          "200 DMA Dist %": 15.66,
+          "SL": 59.54,
+          "T1": 77.36,
+          "T2": 83.3,
+          "T3": 95.18,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -36,7 +67,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "02-12-2026",
+          "Stock": "NN",
+          "CMP": 81.88,
+          "Monthly RSI": 89.6,
+          "Weekly RSI": 61.8,
+          "Signal Date": "25-11-2026",
+          "Entry": 78.56,
+          "SL": 76.74,
+          "T1 (RSI 60 Est.)": 83.7,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
