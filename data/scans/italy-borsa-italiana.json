@@ -1,7 +1,7 @@
 {
   "market": "Italy (Borsa Italiana)",
   "currency": "EUR",
-  "generated_at": "2026-12-01T07:40:40.191899+00:00",
+  "generated_at": "2026-12-02T14:24:07.799379+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,23 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "02-12-2026",
+          "Stock": "ENEL",
+          "CMP": 9.85,
+          "30 DMA": 9.56,
+          "50 DMA": 9.3,
+          "200 DMA": 9.44,
+          "200 DMA Dist %": 4.32,
+          "SL": 9.27,
+          "T1": 11.0,
+          "T2": 11.58,
+          "T3": 12.74,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -36,7 +52,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "02-12-2026",
+          "Stock": "G",
+          "CMP": 44.76,
+          "Monthly RSI": 84.9,
+          "Weekly RSI": 61.3,
+          "Signal Date": "25-11-2026",
+          "Entry": 43.7,
+          "SL": 42.72,
+          "T1 (RSI 60 Est.)": 45.74,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
