@@ -1,7 +1,7 @@
 {
   "market": "Switzerland (SIX)",
   "currency": "CHF",
-  "generated_at": "2026-12-01T07:38:44.755297+00:00",
+  "generated_at": "2026-12-02T14:24:01.523261+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,17 +22,17 @@
       ],
       "rows": [
         {
-          "Date": "01-12-2026",
+          "Date": "02-12-2026",
           "Stock": "HOLN",
-          "CMP": 76.28,
-          "30 DMA": 72.06,
-          "50 DMA": 69.38,
-          "200 DMA": 70.67,
-          "200 DMA Dist %": 7.93,
+          "CMP": 76.84,
+          "30 DMA": 72.83,
+          "50 DMA": 69.73,
+          "200 DMA": 70.74,
+          "200 DMA Dist %": 8.63,
           "SL": 72.54,
-          "T1": 83.76,
-          "T2": 87.5,
-          "T3": 94.98,
+          "T1": 85.44,
+          "T2": 89.74,
+          "T3": 98.34,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -52,7 +52,32 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "02-12-2026",
+          "Stock": "SREN",
+          "CMP": 154.55,
+          "Monthly RSI": 73.7,
+          "Weekly RSI": 68.5,
+          "Signal Date": "19-11-2026",
+          "Entry": 149.5,
+          "SL": 147.3,
+          "T1 (RSI 60 Est.)": 156.75,
+          "Action": "RSI 5-Star Setup"
+        },
+        {
+          "Date": "02-12-2026",
+          "Stock": "SIKA",
+          "CMP": 194.3,
+          "Monthly RSI": 66.7,
+          "Weekly RSI": 60.1,
+          "Signal Date": "20-11-2026",
+          "Entry": 184.7,
+          "SL": 181.55,
+          "T1 (RSI 60 Est.)": 197.45,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
