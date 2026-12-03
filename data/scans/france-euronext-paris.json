@@ -1,7 +1,7 @@
 {
   "market": "France (Euronext Paris)",
   "currency": "EUR",
-  "generated_at": "2026-12-02T14:15:38.074847+00:00",
+  "generated_at": "2026-12-03T18:34:31.834360+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,32 @@
       ],
       "rows": [
         {
-          "Date": "02-12-2026",
+          "Date": "03-12-2026",
           "Stock": "BN",
-          "CMP": 68.54,
-          "30 DMA": 67.1,
-          "50 DMA": 64.07,
+          "CMP": 68.28,
+          "30 DMA": 67.31,
+          "50 DMA": 64.24,
           "200 DMA": 65.85,
-          "200 DMA Dist %": 4.08,
+          "200 DMA Dist %": 3.7,
           "SL": 67.2,
-          "T1": 71.22,
-          "T2": 72.56,
-          "T3": 75.24,
+          "T1": 70.44,
+          "T2": 71.52,
+          "T3": 73.68,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         },
         {
-          "Date": "02-12-2026",
+          "Date": "03-12-2026",
           "Stock": "VIE",
-          "CMP": 36.0,
-          "30 DMA": 33.92,
-          "50 DMA": 32.9,
-          "200 DMA": 33.69,
-          "200 DMA Dist %": 6.84,
+          "CMP": 35.63,
+          "30 DMA": 34.06,
+          "50 DMA": 32.99,
+          "200 DMA": 33.71,
+          "200 DMA Dist %": 5.7,
           "SL": 33.45,
-          "T1": 41.1,
-          "T2": 43.65,
-          "T3": 48.75,
+          "T1": 39.99,
+          "T2": 42.17,
+          "T3": 46.53,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
