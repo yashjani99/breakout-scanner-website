@@ -1,7 +1,7 @@
 {
   "market": "Hong Kong (HKEX)",
   "currency": "HKD",
-  "generated_at": "2026-12-03T10:32:44.524529+00:00",
+  "generated_at": "2026-12-04T17:17:07.465015+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,23 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "03-12-2026",
-          "Stock": "9633",
-          "CMP": 46.62,
-          "30 DMA": 44.92,
-          "50 DMA": 43.07,
-          "200 DMA": 43.16,
-          "200 DMA Dist %": 8.02,
-          "SL": 45.08,
-          "T1": 49.7,
-          "T2": 51.24,
-          "T3": 54.32,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
