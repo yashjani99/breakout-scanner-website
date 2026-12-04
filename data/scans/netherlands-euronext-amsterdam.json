@@ -1,7 +1,7 @@
 {
   "market": "Netherlands (Euronext Amsterdam)",
   "currency": "EUR",
-  "generated_at": "2026-12-03T18:43:53.123328+00:00",
+  "generated_at": "2026-12-04T23:47:59.694416+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,23 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "03-12-2026",
-          "Stock": "AKZA",
-          "CMP": 66.72,
-          "30 DMA": 62.05,
-          "50 DMA": 60.24,
-          "200 DMA": 56.66,
-          "200 DMA Dist %": 17.76,
-          "SL": 59.54,
-          "T1": 81.08,
-          "T2": 88.26,
-          "T3": 102.62,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
