@@ -1,7 +1,7 @@
 {
   "market": "Japan (Tokyo)",
   "currency": "JPY",
-  "generated_at": "2026-12-03T08:52:35.797694+00:00",
+  "generated_at": "2026-12-04T15:47:12.615096+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,83 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "03-12-2026",
-          "Stock": "6902",
-          "CMP": 1978.0,
-          "30 DMA": 1904.0,
-          "50 DMA": 1884.6,
-          "200 DMA": 1905.22,
-          "200 DMA Dist %": 3.82,
-          "SL": 1894.5,
-          "T1": 2145.0,
-          "T2": 2228.5,
-          "T3": 2395.5,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "03-12-2026",
-          "Stock": "8058",
-          "CMP": 5422.0,
-          "30 DMA": 5073.43,
-          "50 DMA": 4934.9,
-          "200 DMA": 4906.87,
-          "200 DMA Dist %": 10.5,
-          "SL": 4833.0,
-          "T1": 6600.0,
-          "T2": 7189.0,
-          "T3": 8367.0,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "03-12-2026",
-          "Stock": "6367",
-          "CMP": 24300.0,
-          "30 DMA": 22666.33,
-          "50 DMA": 21989.32,
-          "200 DMA": 21790.22,
-          "200 DMA Dist %": 11.52,
-          "SL": 23100.0,
-          "T1": 26700.0,
-          "T2": 27900.0,
-          "T3": 30300.0,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "03-12-2026",
-          "Stock": "7203",
-          "CMP": 3447.0,
-          "30 DMA": 3297.5,
-          "50 DMA": 3162.4,
-          "200 DMA": 3087.84,
-          "200 DMA Dist %": 11.63,
-          "SL": 3290.0,
-          "T1": 3761.0,
-          "T2": 3918.0,
-          "T3": 4232.0,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "03-12-2026",
-          "Stock": "6758",
-          "CMP": 4339.0,
-          "30 DMA": 4218.33,
-          "50 DMA": 4043.74,
-          "200 DMA": 3604.44,
-          "200 DMA Dist %": 20.38,
-          "SL": 4231.0,
-          "T1": 4555.0,
-          "T2": 4663.0,
-          "T3": 4879.0,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -112,44 +36,7 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "03-12-2026",
-          "Stock": "7267",
-          "CMP": 1821.0,
-          "Monthly RSI": 61.0,
-          "Weekly RSI": 64.0,
-          "Signal Date": "24-11-2026",
-          "Entry": 1747.0,
-          "SL": 1711.5,
-          "T1 (RSI 60 Est.)": 1862.71,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "03-12-2026",
-          "Stock": "8058",
-          "CMP": 5422.0,
-          "Monthly RSI": 69.3,
-          "Weekly RSI": 61.4,
-          "Signal Date": "20-11-2026",
-          "Entry": 4981.0,
-          "SL": 4833.0,
-          "T1 (RSI 60 Est.)": 5570.0,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "03-12-2026",
-          "Stock": "6098",
-          "CMP": 17280.0,
-          "Monthly RSI": 65.5,
-          "Weekly RSI": 60.1,
-          "Signal Date": "27-11-2026",
-          "Entry": 17085.0,
-          "SL": 16435.0,
-          "T1 (RSI 60 Est.)": 19083.92,
-          "Action": "RSI 5-Star Setup"
-        }
-      ]
+      "rows": []
     },
     "confluence": {
       "label": "Confluence (Both)",
@@ -171,26 +58,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "03-12-2026",
-          "Stock": "8058",
-          "CMP": 5422.0,
-          "30 DMA": 5073.43,
-          "50 DMA": 4934.9,
-          "200 DMA": 4906.87,
-          "200 DMA Dist %": 10.5,
-          "Monthly RSI": 69.3,
-          "Weekly RSI": 61.4,
-          "Signal Date": "20-11-2026",
-          "SL": 4833.0,
-          "T1": 6600.0,
-          "T2": 7189.0,
-          "T3": 8367.0,
-          "CAR Status": "Positive",
-          "Action": "Breakout + RSI 5-Star"
-        }
-      ]
+      "rows": []
     }
   }
 }
