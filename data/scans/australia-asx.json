@@ -1,7 +1,7 @@
 {
   "market": "Australia (ASX)",
   "currency": "AUD",
-  "generated_at": "2026-12-03T07:58:11.336844+00:00",
+  "generated_at": "2026-12-04T15:11:17.300591+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,32 @@
       ],
       "rows": [
         {
-          "Date": "03-12-2026",
+          "Date": "04-12-2026",
           "Stock": "TLS",
-          "CMP": 5.19,
-          "30 DMA": 5.09,
-          "50 DMA": 4.97,
+          "CMP": 5.26,
+          "30 DMA": 5.1,
+          "50 DMA": 4.98,
           "200 DMA": 4.99,
-          "200 DMA Dist %": 3.95,
+          "200 DMA Dist %": 5.33,
           "SL": 5.12,
-          "T1": 5.33,
-          "T2": 5.4,
-          "T3": 5.54,
+          "T1": 5.54,
+          "T2": 5.68,
+          "T3": 5.96,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         },
         {
-          "Date": "03-12-2026",
+          "Date": "04-12-2026",
           "Stock": "CBA",
-          "CMP": 174.92,
-          "30 DMA": 168.33,
-          "50 DMA": 161.97,
-          "200 DMA": 164.72,
-          "200 DMA Dist %": 6.19,
+          "CMP": 176.74,
+          "30 DMA": 168.76,
+          "50 DMA": 162.49,
+          "200 DMA": 164.73,
+          "200 DMA Dist %": 7.29,
           "SL": 165.28,
-          "T1": 194.2,
-          "T2": 203.84,
-          "T3": 223.12,
+          "T1": 199.66,
+          "T2": 211.12,
+          "T3": 234.04,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -69,27 +69,27 @@
       ],
       "rows": [
         {
-          "Date": "03-12-2026",
+          "Date": "04-12-2026",
           "Stock": "ANZ",
-          "CMP": 40.75,
-          "Monthly RSI": 80.5,
-          "Weekly RSI": 66.9,
+          "CMP": 41.09,
+          "Monthly RSI": 80.9,
+          "Weekly RSI": 68.0,
           "Signal Date": "23-11-2026",
           "Entry": 38.48,
           "SL": 37.63,
-          "T1 (RSI 60 Est.)": 41.6,
+          "T1 (RSI 60 Est.)": 41.94,
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "03-12-2026",
+          "Date": "04-12-2026",
           "Stock": "STO",
-          "CMP": 9.62,
-          "Monthly RSI": 72.9,
-          "Weekly RSI": 66.3,
+          "CMP": 9.43,
+          "Monthly RSI": 72.1,
+          "Weekly RSI": 64.7,
           "Signal Date": "26-11-2026",
           "Entry": 8.65,
           "SL": 8.36,
-          "T1 (RSI 60 Est.)": 9.91,
+          "T1 (RSI 60 Est.)": 9.72,
           "Action": "RSI 5-Star Setup"
         }
       ]
