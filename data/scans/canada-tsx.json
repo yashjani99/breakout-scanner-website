@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2026-12-03T21:07:57.486534+00:00",
+  "generated_at": "2026-12-04T10:46:52.207006+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "03-12-2026",
+          "Date": "04-12-2026",
           "Stock": "RCI-B",
           "CMP": 50.19,
           "30 DMA": 48.18,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "03-12-2026",
+          "Date": "04-12-2026",
           "Stock": "TRP",
           "CMP": 95.21,
           "30 DMA": 90.12,
@@ -52,17 +52,17 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "03-12-2026",
+          "Date": "04-12-2026",
           "Stock": "FNV",
           "CMP": 374.67,
-          "30 DMA": 344.99,
-          "50 DMA": 344.66,
-          "200 DMA": 333.71,
-          "200 DMA Dist %": 12.27,
-          "SL": 319.13,
-          "T1": 485.75,
-          "T2": 541.29,
-          "T3": 652.37,
+          "30 DMA": 344.43,
+          "50 DMA": 344.09,
+          "200 DMA": 333.15,
+          "200 DMA Dist %": 12.46,
+          "SL": 318.59,
+          "T1": 486.83,
+          "T2": 542.91,
+          "T3": 655.07,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -84,7 +84,7 @@
       ],
       "rows": [
         {
-          "Date": "03-12-2026",
+          "Date": "04-12-2026",
           "Stock": "POW",
           "CMP": 96.22,
           "Monthly RSI": 77.8,
@@ -96,7 +96,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "03-12-2026",
+          "Date": "04-12-2026",
           "Stock": "BN",
           "CMP": 62.99,
           "Monthly RSI": 66.7,
