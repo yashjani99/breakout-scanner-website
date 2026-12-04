@@ -1,7 +1,7 @@
 {
   "market": "Germany (XETRA)",
   "currency": "EUR",
-  "generated_at": "2026-12-03T18:34:33.958185+00:00",
+  "generated_at": "2026-12-04T23:37:25.924059+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,53 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "03-12-2026",
-          "Stock": "EOAN",
-          "CMP": 19.06,
-          "30 DMA": 18.88,
-          "50 DMA": 18.25,
-          "200 DMA": 18.33,
-          "200 DMA Dist %": 3.96,
-          "SL": 18.43,
-          "T1": 20.32,
-          "T2": 20.95,
-          "T3": 22.21,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "03-12-2026",
-          "Stock": "ADS",
-          "CMP": 171.15,
-          "30 DMA": 171.0,
-          "50 DMA": 162.84,
-          "200 DMA": 156.75,
-          "200 DMA Dist %": 9.19,
-          "SL": 163.85,
-          "T1": 185.75,
-          "T2": 193.05,
-          "T3": 207.65,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "03-12-2026",
-          "Stock": "HEI",
-          "CMP": 185.55,
-          "30 DMA": 171.63,
-          "50 DMA": 160.58,
-          "200 DMA": 169.3,
-          "200 DMA Dist %": 9.6,
-          "SL": 171.55,
-          "T1": 213.55,
-          "T2": 227.55,
-          "T3": 255.55,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -82,20 +36,7 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "03-12-2026",
-          "Stock": "BAYN",
-          "CMP": 54.58,
-          "Monthly RSI": 83.5,
-          "Weekly RSI": 62.5,
-          "Signal Date": "25-11-2026",
-          "Entry": 52.6,
-          "SL": 49.06,
-          "T1 (RSI 60 Est.)": 59.68,
-          "Action": "RSI 5-Star Setup"
-        }
-      ]
+      "rows": []
     },
     "confluence": {
       "label": "Confluence (Both)",
