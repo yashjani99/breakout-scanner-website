@@ -1,7 +1,7 @@
 {
   "market": "Australia (ASX)",
   "currency": "AUD",
-  "generated_at": "2026-12-04T15:11:17.300591+00:00",
+  "generated_at": "2026-12-05T15:50:31.511207+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "04-12-2026",
+          "Date": "05-12-2026",
           "Stock": "TLS",
           "CMP": 5.26,
           "30 DMA": 5.1,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "04-12-2026",
+          "Date": "05-12-2026",
           "Stock": "CBA",
           "CMP": 176.74,
           "30 DMA": 168.76,
@@ -69,7 +69,7 @@
       ],
       "rows": [
         {
-          "Date": "04-12-2026",
+          "Date": "05-12-2026",
           "Stock": "ANZ",
           "CMP": 41.09,
           "Monthly RSI": 80.9,
@@ -81,7 +81,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "04-12-2026",
+          "Date": "05-12-2026",
           "Stock": "STO",
           "CMP": 9.43,
           "Monthly RSI": 72.1,
