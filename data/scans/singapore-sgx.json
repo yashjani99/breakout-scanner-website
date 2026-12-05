@@ -1,7 +1,7 @@
 {
   "market": "Singapore (SGX)",
   "currency": "SGD",
-  "generated_at": "2026-12-04T18:14:59.524681+00:00",
+  "generated_at": "2026-12-05T18:18:35.930606+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
