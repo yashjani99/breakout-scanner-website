@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2026-12-05T03:00:37.963928+00:00",
+  "generated_at": "2026-12-06T02:38:43.491774+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "RCI-B",
           "CMP": 51.88,
           "30 DMA": 48.4,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "TRP",
           "CMP": 95.47,
           "30 DMA": 90.39,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "FNV",
           "CMP": 382.45,
           "30 DMA": 346.51,
@@ -84,7 +84,7 @@
       ],
       "rows": [
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "POW",
           "CMP": 95.79,
           "Monthly RSI": 77.5,
