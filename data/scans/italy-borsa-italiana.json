@@ -1,7 +1,7 @@
 {
   "market": "Italy (Borsa Italiana)",
   "currency": "EUR",
-  "generated_at": "2026-12-05T23:08:55.395331+00:00",
+  "generated_at": "2026-12-06T23:16:19.690162+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "ENEL",
           "CMP": 9.95,
           "30 DMA": 9.61,
@@ -54,7 +54,7 @@
       ],
       "rows": [
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "G",
           "CMP": 44.42,
           "Monthly RSI": 84.7,
