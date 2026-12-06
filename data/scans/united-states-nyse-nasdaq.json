@@ -1,7 +1,7 @@
 {
   "market": "United States (NYSE/NASDAQ)",
   "currency": "USD",
-  "generated_at": "2026-12-05T02:59:53.778361+00:00",
+  "generated_at": "2026-12-06T02:36:10.581399+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "WMT",
           "CMP": 126.76,
           "30 DMA": 126.34,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "HD",
           "CMP": 356.79,
           "30 DMA": 341.62,
@@ -69,7 +69,7 @@
       ],
       "rows": [
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "V",
           "CMP": 430.97,
           "Monthly RSI": 78.4,
