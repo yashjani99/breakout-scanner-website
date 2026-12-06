@@ -1,7 +1,7 @@
 {
   "market": "Germany (XETRA)",
   "currency": "EUR",
-  "generated_at": "2026-12-05T22:53:57.965666+00:00",
+  "generated_at": "2026-12-06T23:01:23.660061+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "EOAN",
           "CMP": 19.27,
           "30 DMA": 18.9,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "ADS",
           "CMP": 171.6,
           "30 DMA": 171.47,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "HEI",
           "CMP": 189.55,
           "30 DMA": 173.02,
@@ -84,7 +84,7 @@
       ],
       "rows": [
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "BAYN",
           "CMP": 55.24,
           "Monthly RSI": 83.8,
