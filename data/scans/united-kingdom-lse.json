@@ -1,7 +1,7 @@
 {
   "market": "United Kingdom (LSE)",
   "currency": "GBP",
-  "generated_at": "2026-12-05T22:53:04.209910+00:00",
+  "generated_at": "2026-12-06T22:59:38.927293+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "NG",
           "CMP": 1282.0,
           "30 DMA": 1252.16,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "BATS",
           "CMP": 4668.0,
           "30 DMA": 4552.9,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "AZN",
           "CMP": 14568.0,
           "30 DMA": 13788.93,
@@ -67,7 +67,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "ULVR",
           "CMP": 5108.0,
           "30 DMA": 4943.65,
@@ -82,7 +82,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "EXPN",
           "CMP": 3247.0,
           "30 DMA": 2994.27,
@@ -97,7 +97,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "REL",
           "CMP": 3241.0,
           "30 DMA": 3021.4,
@@ -129,7 +129,7 @@
       ],
       "rows": [
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "IMB",
           "CMP": 3596.0,
           "Monthly RSI": 70.6,
@@ -141,7 +141,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "TSCO",
           "CMP": 551.0,
           "Monthly RSI": 69.8,
@@ -153,7 +153,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "ULVR",
           "CMP": 5108.0,
           "Monthly RSI": 60.1,
@@ -165,7 +165,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "EXPN",
           "CMP": 3247.0,
           "Monthly RSI": 68.3,
@@ -200,7 +200,7 @@
       ],
       "rows": [
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "ULVR",
           "CMP": 5108.0,
           "30 DMA": 4943.65,
@@ -218,7 +218,7 @@
           "Action": "Breakout + RSI 5-Star"
         },
         {
-          "Date": "05-12-2026",
+          "Date": "06-12-2026",
           "Stock": "EXPN",
           "CMP": 3247.0,
           "30 DMA": 2994.27,
