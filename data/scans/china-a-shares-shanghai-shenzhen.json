@@ -1,7 +1,7 @@
 {
   "market": "China A-Shares (Shanghai/Shenzhen)",
   "currency": "CNY",
-  "generated_at": "2026-12-06T16:30:15.166499+00:00",
+  "generated_at": "2026-12-07T20:56:00.668096+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,23 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "06-12-2026",
-          "Stock": "600519",
-          "CMP": 1513.0,
-          "30 DMA": 1440.89,
-          "50 DMA": 1376.93,
-          "200 DMA": 1336.39,
-          "200 DMA Dist %": 13.22,
-          "SL": 1420.0,
-          "T1": 1699.0,
-          "T2": 1792.0,
-          "T3": 1978.0,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
