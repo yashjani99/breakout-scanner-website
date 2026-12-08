@@ -1,7 +1,7 @@
 {
   "market": "United States (NYSE/NASDAQ)",
   "currency": "USD",
-  "generated_at": "2026-12-07T02:46:31.043537+00:00",
+  "generated_at": "2026-12-08T07:13:17.713600+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,17 @@
       ],
       "rows": [
         {
-          "Date": "07-12-2026",
-          "Stock": "WMT",
-          "CMP": 126.76,
-          "30 DMA": 126.34,
-          "50 DMA": 120.44,
-          "200 DMA": 118.72,
-          "200 DMA Dist %": 6.77,
-          "SL": 125.05,
-          "T1": 130.18,
-          "T2": 131.89,
-          "T3": 135.31,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "07-12-2026",
+          "Date": "08-12-2026",
           "Stock": "HD",
-          "CMP": 356.79,
-          "30 DMA": 341.62,
-          "50 DMA": 322.71,
-          "200 DMA": 325.49,
-          "200 DMA Dist %": 9.62,
-          "SL": 335.9,
-          "T1": 398.57,
-          "T2": 419.46,
-          "T3": 461.24,
+          "CMP": 352.2,
+          "30 DMA": 342.77,
+          "50 DMA": 323.93,
+          "200 DMA": 325.39,
+          "200 DMA Dist %": 8.24,
+          "SL": 337.03,
+          "T1": 382.54,
+          "T2": 397.71,
+          "T3": 428.04,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -69,15 +54,15 @@
       ],
       "rows": [
         {
-          "Date": "07-12-2026",
+          "Date": "08-12-2026",
           "Stock": "V",
-          "CMP": 430.97,
-          "Monthly RSI": 78.4,
-          "Weekly RSI": 69.5,
+          "CMP": 433.56,
+          "Monthly RSI": 78.6,
+          "Weekly RSI": 70.1,
           "Signal Date": "20-11-2026",
           "Entry": 408.74,
           "SL": 400.74,
-          "T1 (RSI 60 Est.)": 438.97,
+          "T1 (RSI 60 Est.)": 441.56,
           "Action": "RSI 5-Star Setup"
         }
       ]
