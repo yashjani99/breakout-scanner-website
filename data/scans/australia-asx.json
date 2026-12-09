@@ -1,7 +1,7 @@
 {
   "market": "Australia (ASX)",
   "currency": "AUD",
-  "generated_at": "2026-12-08T18:53:37.468108+00:00",
+  "generated_at": "2026-12-09T21:28:21.661299+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,47 @@
       ],
       "rows": [
         {
-          "Date": "08-12-2026",
+          "Date": "09-12-2026",
           "Stock": "TLS",
-          "CMP": 5.19,
-          "30 DMA": 5.12,
+          "CMP": 5.24,
+          "30 DMA": 5.14,
           "50 DMA": 5.0,
           "200 DMA": 5.0,
-          "200 DMA Dist %": 3.88,
+          "200 DMA Dist %": 4.86,
           "SL": 5.12,
-          "T1": 5.32,
-          "T2": 5.39,
-          "T3": 5.52,
+          "T1": 5.47,
+          "T2": 5.58,
+          "T3": 5.81,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         },
         {
-          "Date": "08-12-2026",
+          "Date": "09-12-2026",
           "Stock": "CBA",
-          "CMP": 174.42,
-          "30 DMA": 169.51,
-          "50 DMA": 163.41,
+          "CMP": 172.74,
+          "30 DMA": 169.84,
+          "50 DMA": 163.85,
           "200 DMA": 164.72,
-          "200 DMA Dist %": 5.89,
-          "SL": 167.23,
-          "T1": 188.8,
-          "T2": 195.99,
-          "T3": 210.37,
+          "200 DMA Dist %": 4.87,
+          "SL": 168.14,
+          "T1": 181.94,
+          "T2": 186.54,
+          "T3": 195.74,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "09-12-2026",
+          "Stock": "WDS",
+          "CMP": 33.99,
+          "30 DMA": 31.69,
+          "50 DMA": 32.04,
+          "200 DMA": 31.24,
+          "200 DMA Dist %": 8.79,
+          "SL": 30.25,
+          "T1": 41.47,
+          "T2": 45.21,
+          "T3": 52.69,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -69,39 +84,39 @@
       ],
       "rows": [
         {
-          "Date": "08-12-2026",
+          "Date": "09-12-2026",
           "Stock": "STO",
-          "CMP": 9.78,
-          "Monthly RSI": 73.5,
-          "Weekly RSI": 67.7,
+          "CMP": 9.53,
+          "Monthly RSI": 72.5,
+          "Weekly RSI": 65.6,
           "Signal Date": "26-11-2026",
           "Entry": 8.65,
           "SL": 8.36,
-          "T1 (RSI 60 Est.)": 10.07,
+          "T1 (RSI 60 Est.)": 9.82,
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "08-12-2026",
+          "Date": "09-12-2026",
           "Stock": "ANZ",
-          "CMP": 40.41,
-          "Monthly RSI": 80.2,
-          "Weekly RSI": 63.7,
+          "CMP": 40.2,
+          "Monthly RSI": 80.0,
+          "Weekly RSI": 62.5,
           "Signal Date": "23-11-2026",
           "Entry": 38.48,
           "SL": 37.63,
-          "T1 (RSI 60 Est.)": 41.26,
+          "T1 (RSI 60 Est.)": 41.05,
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "08-12-2026",
+          "Date": "09-12-2026",
           "Stock": "WDS",
-          "CMP": 34.01,
+          "CMP": 33.99,
           "Monthly RSI": 65.1,
-          "Weekly RSI": 60.1,
+          "Weekly RSI": 60.0,
           "Signal Date": "25-11-2026",
           "Entry": 30.42,
           "SL": 29.3,
-          "T1 (RSI 60 Est.)": 35.13,
+          "T1 (RSI 60 Est.)": 35.11,
           "Action": "RSI 5-Star Setup"
         }
       ]
@@ -126,7 +141,26 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "09-12-2026",
+          "Stock": "WDS",
+          "CMP": 33.99,
+          "30 DMA": 31.69,
+          "50 DMA": 32.04,
+          "200 DMA": 31.24,
+          "200 DMA Dist %": 8.79,
+          "Monthly RSI": 65.1,
+          "Weekly RSI": 60.0,
+          "Signal Date": "25-11-2026",
+          "SL": 30.25,
+          "T1": 41.47,
+          "T2": 45.21,
+          "T3": 52.69,
+          "CAR Status": "Positive",
+          "Action": "Breakout + RSI 5-Star"
+        }
+      ]
     }
   }
 }
