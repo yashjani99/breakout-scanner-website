@@ -1,7 +1,7 @@
 {
   "market": "Brazil (B3)",
   "currency": "BRL",
-  "generated_at": "2026-12-08T06:48:07.828630+00:00",
+  "generated_at": "2026-12-09T04:55:55.721421+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,47 +22,17 @@
       ],
       "rows": [
         {
-          "Date": "08-12-2026",
+          "Date": "09-12-2026",
           "Stock": "ABEV3",
           "CMP": 16.24,
-          "30 DMA": 15.77,
-          "50 DMA": 15.87,
-          "200 DMA": 15.65,
-          "200 DMA Dist %": 3.74,
+          "30 DMA": 15.74,
+          "50 DMA": 15.89,
+          "200 DMA": 15.66,
+          "200 DMA Dist %": 3.73,
           "SL": 15.65,
           "T1": 17.42,
           "T2": 18.01,
           "T3": 19.19,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "08-12-2026",
-          "Stock": "WEGE3",
-          "CMP": 49.59,
-          "30 DMA": 49.21,
-          "50 DMA": 49.54,
-          "200 DMA": 47.62,
-          "200 DMA Dist %": 4.13,
-          "SL": 48.15,
-          "T1": 52.47,
-          "T2": 53.91,
-          "T3": 56.79,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "08-12-2026",
-          "Stock": "SUZB3",
-          "CMP": 52.44,
-          "30 DMA": 52.26,
-          "50 DMA": 48.75,
-          "200 DMA": 46.59,
-          "200 DMA Dist %": 12.55,
-          "SL": 50.82,
-          "T1": 55.68,
-          "T2": 57.3,
-          "T3": 60.54,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
