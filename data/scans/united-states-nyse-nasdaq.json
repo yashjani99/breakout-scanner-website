@@ -1,7 +1,7 @@
 {
   "market": "United States (NYSE/NASDAQ)",
   "currency": "USD",
-  "generated_at": "2026-12-08T07:13:17.713600+00:00",
+  "generated_at": "2026-12-09T06:00:34.632811+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,17 +22,32 @@
       ],
       "rows": [
         {
-          "Date": "08-12-2026",
+          "Date": "09-12-2026",
           "Stock": "HD",
-          "CMP": 352.2,
-          "30 DMA": 342.77,
-          "50 DMA": 323.93,
-          "200 DMA": 325.39,
-          "200 DMA Dist %": 8.24,
-          "SL": 337.03,
-          "T1": 382.54,
-          "T2": 397.71,
-          "T3": 428.04,
+          "CMP": 348.43,
+          "30 DMA": 343.81,
+          "50 DMA": 325.14,
+          "200 DMA": 325.3,
+          "200 DMA Dist %": 7.11,
+          "SL": 340.96,
+          "T1": 363.38,
+          "T2": 370.85,
+          "T3": 385.8,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "09-12-2026",
+          "Stock": "V",
+          "CMP": 437.47,
+          "30 DMA": 420.84,
+          "50 DMA": 407.05,
+          "200 DMA": 353.86,
+          "200 DMA Dist %": 23.63,
+          "SL": 407.4,
+          "T1": 497.61,
+          "T2": 527.68,
+          "T3": 587.82,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -54,15 +69,15 @@
       ],
       "rows": [
         {
-          "Date": "08-12-2026",
+          "Date": "09-12-2026",
           "Stock": "V",
-          "CMP": 433.56,
-          "Monthly RSI": 78.6,
-          "Weekly RSI": 70.1,
+          "CMP": 437.47,
+          "Monthly RSI": 78.9,
+          "Weekly RSI": 71.0,
           "Signal Date": "20-11-2026",
           "Entry": 408.74,
           "SL": 400.74,
-          "T1 (RSI 60 Est.)": 441.56,
+          "T1 (RSI 60 Est.)": 445.47,
           "Action": "RSI 5-Star Setup"
         }
       ]
@@ -87,7 +102,26 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "09-12-2026",
+          "Stock": "V",
+          "CMP": 437.47,
+          "30 DMA": 420.84,
+          "50 DMA": 407.05,
+          "200 DMA": 353.86,
+          "200 DMA Dist %": 23.63,
+          "Monthly RSI": 78.9,
+          "Weekly RSI": 71.0,
+          "Signal Date": "20-11-2026",
+          "SL": 407.4,
+          "T1": 497.61,
+          "T2": 527.68,
+          "T3": 587.82,
+          "CAR Status": "Positive",
+          "Action": "Breakout + RSI 5-Star"
+        }
+      ]
     }
   }
 }
