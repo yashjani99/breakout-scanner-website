@@ -1,7 +1,7 @@
 {
   "market": "Italy (Borsa Italiana)",
   "currency": "EUR",
-  "generated_at": "2026-12-09T02:30:29.438688+00:00",
+  "generated_at": "2026-12-10T06:46:33.902387+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
