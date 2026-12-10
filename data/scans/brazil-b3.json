@@ -1,7 +1,7 @@
 {
   "market": "Brazil (B3)",
   "currency": "BRL",
-  "generated_at": "2026-12-09T04:55:55.721421+00:00",
+  "generated_at": "2026-12-10T08:55:22.315255+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,23 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "09-12-2026",
-          "Stock": "ABEV3",
-          "CMP": 16.24,
-          "30 DMA": 15.74,
-          "50 DMA": 15.89,
-          "200 DMA": 15.66,
-          "200 DMA Dist %": 3.73,
-          "SL": 15.65,
-          "T1": 17.42,
-          "T2": 18.01,
-          "T3": 19.19,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
