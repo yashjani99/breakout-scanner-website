@@ -1,7 +1,7 @@
 {
   "market": "Germany (XETRA)",
   "currency": "EUR",
-  "generated_at": "2026-12-10T06:30:15.300661+00:00",
+  "generated_at": "2026-12-11T08:17:46.369893+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,68 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "11-12-2026",
+          "Stock": "EOAN",
+          "CMP": 19.45,
+          "30 DMA": 19.0,
+          "50 DMA": 18.5,
+          "200 DMA": 18.35,
+          "200 DMA Dist %": 6.03,
+          "SL": 18.72,
+          "T1": 20.93,
+          "T2": 21.66,
+          "T3": 23.13,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "11-12-2026",
+          "Stock": "CON",
+          "CMP": 73.39,
+          "30 DMA": 71.5,
+          "50 DMA": 70.36,
+          "200 DMA": 68.24,
+          "200 DMA Dist %": 7.54,
+          "SL": 69.5,
+          "T1": 81.17,
+          "T2": 85.06,
+          "T3": 92.84,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "11-12-2026",
+          "Stock": "HEI",
+          "CMP": 188.2,
+          "30 DMA": 177.09,
+          "50 DMA": 164.18,
+          "200 DMA": 169.24,
+          "200 DMA Dist %": 11.2,
+          "SL": 182.45,
+          "T1": 199.7,
+          "T2": 205.45,
+          "T3": 216.95,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "11-12-2026",
+          "Stock": "ALV",
+          "CMP": 472.2,
+          "30 DMA": 460.57,
+          "50 DMA": 446.46,
+          "200 DMA": 409.65,
+          "200 DMA Dist %": 15.27,
+          "SL": 457.0,
+          "T1": 502.6,
+          "T2": 517.8,
+          "T3": 548.2,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -36,7 +97,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "11-12-2026",
+          "Stock": "DB1",
+          "CMP": 322.2,
+          "Monthly RSI": 78.1,
+          "Weekly RSI": 68.9,
+          "Signal Date": "03-12-2026",
+          "Entry": 319.9,
+          "SL": 305.3,
+          "T1 (RSI 60 Est.)": 349.1,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
