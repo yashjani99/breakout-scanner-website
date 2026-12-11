@@ -1,7 +1,7 @@
 {
   "market": "Switzerland (SIX)",
   "currency": "CHF",
-  "generated_at": "2026-12-10T06:46:16.945965+00:00",
+  "generated_at": "2026-12-11T08:27:18.346656+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,17 @@
       ],
       "rows": [
         {
-          "Date": "10-12-2026",
+          "Date": "11-12-2026",
           "Stock": "HOLN",
-          "CMP": 77.04,
-          "30 DMA": 74.51,
-          "50 DMA": 70.68,
-          "200 DMA": 70.85,
-          "200 DMA Dist %": 8.73,
-          "SL": 75.26,
-          "T1": 80.6,
-          "T2": 82.38,
-          "T3": 85.94,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "10-12-2026",
-          "Stock": "SIKA",
-          "CMP": 196.25,
-          "30 DMA": 189.29,
-          "50 DMA": 184.99,
-          "200 DMA": 166.6,
-          "200 DMA Dist %": 17.8,
-          "SL": 187.45,
-          "T1": 213.85,
-          "T2": 222.65,
-          "T3": 240.25,
+          "CMP": 75.26,
+          "30 DMA": 74.94,
+          "50 DMA": 71.14,
+          "200 DMA": 70.91,
+          "200 DMA Dist %": 6.13,
+          "SL": 75.08,
+          "T1": 75.62,
+          "T2": 75.8,
+          "T3": 76.16,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -67,20 +52,7 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "10-12-2026",
-          "Stock": "SIKA",
-          "CMP": 196.25,
-          "Monthly RSI": 67.1,
-          "Weekly RSI": 61.0,
-          "Signal Date": "20-11-2026",
-          "Entry": 184.7,
-          "SL": 181.55,
-          "T1 (RSI 60 Est.)": 199.4,
-          "Action": "RSI 5-Star Setup"
-        }
-      ]
+      "rows": []
     },
     "confluence": {
       "label": "Confluence (Both)",
@@ -102,26 +74,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "10-12-2026",
-          "Stock": "SIKA",
-          "CMP": 196.25,
-          "30 DMA": 189.29,
-          "50 DMA": 184.99,
-          "200 DMA": 166.6,
-          "200 DMA Dist %": 17.8,
-          "Monthly RSI": 67.1,
-          "Weekly RSI": 61.0,
-          "Signal Date": "20-11-2026",
-          "SL": 187.45,
-          "T1": 213.85,
-          "T2": 222.65,
-          "T3": 240.25,
-          "CAR Status": "Positive",
-          "Action": "Breakout + RSI 5-Star"
-        }
-      ]
+      "rows": []
     }
   }
 }
