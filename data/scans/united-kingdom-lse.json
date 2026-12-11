@@ -1,7 +1,7 @@
 {
   "market": "United Kingdom (LSE)",
   "currency": "GBP",
-  "generated_at": "2026-12-10T06:28:16.607077+00:00",
+  "generated_at": "2026-12-11T08:16:08.820806+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,68 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "11-12-2026",
+          "Stock": "AZN",
+          "CMP": 14182.0,
+          "30 DMA": 13995.07,
+          "50 DMA": 13356.16,
+          "200 DMA": 13369.51,
+          "200 DMA Dist %": 6.08,
+          "SL": 13820.0,
+          "T1": 14906.0,
+          "T2": 15268.0,
+          "T3": 15992.0,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "11-12-2026",
+          "Stock": "ULVR",
+          "CMP": 5033.0,
+          "30 DMA": 4978.03,
+          "50 DMA": 4897.76,
+          "200 DMA": 4623.78,
+          "200 DMA Dist %": 8.85,
+          "SL": 4927.5,
+          "T1": 5244.0,
+          "T2": 5349.5,
+          "T3": 5560.5,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "11-12-2026",
+          "Stock": "EXPN",
+          "CMP": 3116.0,
+          "30 DMA": 3039.97,
+          "50 DMA": 2935.48,
+          "200 DMA": 2760.4,
+          "200 DMA Dist %": 12.88,
+          "SL": 3002.0,
+          "T1": 3344.0,
+          "T2": 3458.0,
+          "T3": 3686.0,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "11-12-2026",
+          "Stock": "REL",
+          "CMP": 3257.0,
+          "30 DMA": 3068.77,
+          "50 DMA": 2967.32,
+          "200 DMA": 2641.51,
+          "200 DMA Dist %": 23.3,
+          "SL": 3036.0,
+          "T1": 3699.0,
+          "T2": 3920.0,
+          "T3": 4362.0,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -36,7 +97,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "11-12-2026",
+          "Stock": "IMB",
+          "CMP": 3541.81,
+          "Monthly RSI": 69.8,
+          "Weekly RSI": 70.8,
+          "Signal Date": "20-11-2026",
+          "Entry": 2798.61,
+          "SL": 2759.62,
+          "T1 (RSI 60 Est.)": 3580.81,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
