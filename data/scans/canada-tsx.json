@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2026-12-10T09:55:08.767394+00:00",
+  "generated_at": "2026-12-11T11:04:40.124639+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,32 @@
       ],
       "rows": [
         {
-          "Date": "10-12-2026",
+          "Date": "11-12-2026",
           "Stock": "TRP",
-          "CMP": 95.59,
-          "30 DMA": 91.11,
-          "50 DMA": 89.08,
-          "200 DMA": 88.83,
-          "200 DMA Dist %": 7.61,
-          "SL": 89.32,
-          "T1": 108.13,
-          "T2": 114.4,
-          "T3": 126.94,
+          "CMP": 95.4,
+          "30 DMA": 91.29,
+          "50 DMA": 89.34,
+          "200 DMA": 88.89,
+          "200 DMA Dist %": 7.33,
+          "SL": 89.59,
+          "T1": 107.02,
+          "T2": 112.83,
+          "T3": 124.45,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         },
         {
-          "Date": "10-12-2026",
+          "Date": "11-12-2026",
           "Stock": "RCI-B",
-          "CMP": 52.12,
-          "30 DMA": 48.71,
-          "50 DMA": 46.8,
+          "CMP": 51.98,
+          "30 DMA": 48.99,
+          "50 DMA": 46.97,
           "200 DMA": 48.36,
-          "200 DMA Dist %": 7.78,
+          "200 DMA Dist %": 7.49,
           "SL": 49.02,
-          "T1": 58.33,
-          "T2": 61.43,
-          "T3": 67.64,
+          "T1": 57.91,
+          "T2": 60.87,
+          "T3": 66.8,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -67,32 +67,7 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "10-12-2026",
-          "Stock": "POW",
-          "CMP": 96.02,
-          "Monthly RSI": 77.7,
-          "Weekly RSI": 60.9,
-          "Signal Date": "20-11-2026",
-          "Entry": 93.25,
-          "SL": 89.79,
-          "T1 (RSI 60 Est.)": 100.17,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "10-12-2026",
-          "Stock": "FNV",
-          "CMP": 388.55,
-          "Monthly RSI": 71.6,
-          "Weekly RSI": 60.3,
-          "Signal Date": "20-11-2026",
-          "Entry": 328.77,
-          "SL": 318.59,
-          "T1 (RSI 60 Est.)": 398.73,
-          "Action": "RSI 5-Star Setup"
-        }
-      ]
+      "rows": []
     },
     "confluence": {
       "label": "Confluence (Both)",
