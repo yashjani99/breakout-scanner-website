@@ -1,7 +1,7 @@
 {
   "market": "United States (NYSE/NASDAQ)",
   "currency": "USD",
-  "generated_at": "2026-12-11T11:02:56.813381+00:00",
+  "generated_at": "2026-12-12T11:22:18.998497+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -38,15 +38,15 @@
       ],
       "rows": [
         {
-          "Date": "11-12-2026",
+          "Date": "12-12-2026",
           "Stock": "V",
-          "CMP": 430.51,
-          "Monthly RSI": 78.3,
-          "Weekly RSI": 69.2,
+          "CMP": 429.4,
+          "Monthly RSI": 78.2,
+          "Weekly RSI": 68.6,
           "Signal Date": "20-11-2026",
           "Entry": 408.74,
           "SL": 400.74,
-          "T1 (RSI 60 Est.)": 438.51,
+          "T1 (RSI 60 Est.)": 437.4,
           "Action": "RSI 5-Star Setup"
         }
       ]
