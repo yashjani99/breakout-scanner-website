@@ -1,7 +1,7 @@
 {
   "market": "Japan (Tokyo)",
   "currency": "JPY",
-  "generated_at": "2026-12-12T22:59:36.350038+00:00",
+  "generated_at": "2026-12-13T22:43:54.154106+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "12-12-2026",
+          "Date": "13-12-2026",
           "Stock": "6902",
           "CMP": 1971.0,
           "30 DMA": 1929.28,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "12-12-2026",
+          "Date": "13-12-2026",
           "Stock": "6367",
           "CMP": 23295.0,
           "30 DMA": 23165.33,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "12-12-2026",
+          "Date": "13-12-2026",
           "Stock": "7203",
           "CMP": 3365.0,
           "30 DMA": 3361.83,
