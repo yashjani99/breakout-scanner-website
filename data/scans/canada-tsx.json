@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2026-12-12T11:24:38.621641+00:00",
+  "generated_at": "2026-12-13T09:15:20.778945+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "12-12-2026",
+          "Date": "13-12-2026",
           "Stock": "TRP",
           "CMP": 92.17,
           "30 DMA": 91.36,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "12-12-2026",
+          "Date": "13-12-2026",
           "Stock": "RCI-B",
           "CMP": 52.19,
           "30 DMA": 49.23,
