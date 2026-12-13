@@ -1,7 +1,7 @@
 {
   "market": "France (Euronext Paris)",
   "currency": "EUR",
-  "generated_at": "2026-12-12T08:31:32.114370+00:00",
+  "generated_at": "2026-12-13T06:41:33.637223+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,38 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "13-12-2026",
+          "Stock": "VIE",
+          "CMP": 35.96,
+          "30 DMA": 34.76,
+          "50 DMA": 33.62,
+          "200 DMA": 33.79,
+          "200 DMA Dist %": 6.43,
+          "SL": 35.0,
+          "T1": 37.88,
+          "T2": 38.84,
+          "T3": 40.76,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "13-12-2026",
+          "Stock": "CAP",
+          "CMP": 124.95,
+          "30 DMA": 123.66,
+          "50 DMA": 122.06,
+          "200 DMA": 105.71,
+          "200 DMA Dist %": 18.2,
+          "SL": 118.2,
+          "T1": 138.45,
+          "T2": 145.2,
+          "T3": 158.7,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -36,7 +67,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "13-12-2026",
+          "Stock": "CAP",
+          "CMP": 124.95,
+          "Monthly RSI": 64.8,
+          "Weekly RSI": 60.2,
+          "Signal Date": "23-11-2026",
+          "Entry": 118.15,
+          "SL": 113.7,
+          "T1 (RSI 60 Est.)": 129.4,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
@@ -58,7 +102,26 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "13-12-2026",
+          "Stock": "CAP",
+          "CMP": 124.95,
+          "30 DMA": 123.66,
+          "50 DMA": 122.06,
+          "200 DMA": 105.71,
+          "200 DMA Dist %": 18.2,
+          "Monthly RSI": 64.8,
+          "Weekly RSI": 60.2,
+          "Signal Date": "23-11-2026",
+          "SL": 118.2,
+          "T1": 138.45,
+          "T2": 145.2,
+          "T3": 158.7,
+          "CAR Status": "Positive",
+          "Action": "Breakout + RSI 5-Star"
+        }
+      ]
     }
   }
 }
