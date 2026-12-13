@@ -1,7 +1,7 @@
 {
   "market": "United Kingdom (LSE)",
   "currency": "GBP",
-  "generated_at": "2026-12-12T08:29:44.061676+00:00",
+  "generated_at": "2026-12-13T06:40:04.197158+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,83 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "13-12-2026",
+          "Stock": "NG",
+          "CMP": 1257.5,
+          "30 DMA": 1256.83,
+          "50 DMA": 1232.66,
+          "200 DMA": 1232.46,
+          "200 DMA Dist %": 2.03,
+          "SL": 1243.72,
+          "T1": 1285.06,
+          "T2": 1298.84,
+          "T3": 1326.4,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "13-12-2026",
+          "Stock": "AZN",
+          "CMP": 14388.0,
+          "30 DMA": 14013.07,
+          "50 DMA": 13408.76,
+          "200 DMA": 13364.3,
+          "200 DMA Dist %": 7.66,
+          "SL": 13852.62,
+          "T1": 15458.77,
+          "T2": 15994.15,
+          "T3": 17064.92,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "13-12-2026",
+          "Stock": "ULVR",
+          "CMP": 5098.0,
+          "30 DMA": 4986.03,
+          "50 DMA": 4910.29,
+          "200 DMA": 4622.0,
+          "200 DMA Dist %": 10.3,
+          "SL": 4927.5,
+          "T1": 5439.0,
+          "T2": 5609.5,
+          "T3": 5950.5,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "13-12-2026",
+          "Stock": "EXPN",
+          "CMP": 3173.0,
+          "30 DMA": 3047.67,
+          "50 DMA": 2950.7,
+          "200 DMA": 2762.6,
+          "200 DMA Dist %": 14.86,
+          "SL": 3048.0,
+          "T1": 3423.0,
+          "T2": 3548.0,
+          "T3": 3798.0,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "13-12-2026",
+          "Stock": "REL",
+          "CMP": 3255.0,
+          "30 DMA": 3078.13,
+          "50 DMA": 2982.22,
+          "200 DMA": 2644.96,
+          "200 DMA Dist %": 23.06,
+          "SL": 3036.0,
+          "T1": 3693.0,
+          "T2": 3912.0,
+          "T3": 4350.0,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
