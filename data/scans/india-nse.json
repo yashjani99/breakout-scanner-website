@@ -1,7 +1,7 @@
 {
   "market": "India (NSE)",
   "currency": "INR",
-  "generated_at": "2026-12-13T02:12:59.879962+00:00",
+  "generated_at": "2026-12-14T02:07:44.051362+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "IOC",
           "CMP": 146.87,
           "30 DMA": 143.78,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "DELHIVERY",
           "CMP": 467.0,
           "30 DMA": 445.35,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "ASIANPAINT",
           "CMP": 2616.6,
           "30 DMA": 2535.4,
@@ -67,7 +67,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "SUNPHARMA",
           "CMP": 1927.0,
           "30 DMA": 1875.07,
@@ -82,7 +82,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "MARUTI",
           "CMP": 13750.0,
           "30 DMA": 13117.53,
@@ -97,7 +97,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "CANBK",
           "CMP": 136.0,
           "30 DMA": 129.98,
@@ -112,7 +112,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "HDFCAMC",
           "CMP": 2682.5,
           "30 DMA": 2615.72,
@@ -127,7 +127,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "HEROMOTOCO",
           "CMP": 5502.5,
           "30 DMA": 5437.58,
@@ -142,7 +142,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "TATACONSUM",
           "CMP": 1146.1,
           "30 DMA": 1111.25,
@@ -157,7 +157,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "LT",
           "CMP": 4163.5,
           "30 DMA": 4106.24,
@@ -172,7 +172,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "HINDUNILVR",
           "CMP": 2198.8,
           "30 DMA": 2062.53,
@@ -187,7 +187,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "BLUESTARCO",
           "CMP": 1755.0,
           "30 DMA": 1687.17,
@@ -202,7 +202,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "ABB",
           "CMP": 7343.0,
           "30 DMA": 7020.33,
@@ -217,7 +217,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "MAXHEALTH",
           "CMP": 1081.9,
           "30 DMA": 1008.41,
@@ -232,7 +232,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "INFY",
           "CMP": 1204.0,
           "30 DMA": 1158.62,
@@ -247,7 +247,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "ITC",
           "CMP": 305.5,
           "30 DMA": 292.99,
@@ -262,7 +262,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "INDIANB",
           "CMP": 928.35,
           "30 DMA": 917.77,
@@ -277,7 +277,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "TORNTPHARM",
           "CMP": 4988.0,
           "30 DMA": 4828.54,
@@ -292,7 +292,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "CIPLA",
           "CMP": 1496.0,
           "30 DMA": 1428.59,
@@ -307,7 +307,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "IDFCFIRSTB",
           "CMP": 83.83,
           "30 DMA": 82.08,
@@ -322,7 +322,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "KFINTECH",
           "CMP": 986.9,
           "30 DMA": 940.82,
@@ -337,7 +337,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "SBIN",
           "CMP": 1141.0,
           "30 DMA": 1089.49,
@@ -352,7 +352,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "ABCAPITAL",
           "CMP": 414.0,
           "30 DMA": 406.02,
@@ -367,7 +367,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "BAJFINANCE",
           "CMP": 1096.0,
           "30 DMA": 1070.93,
@@ -382,7 +382,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "TRENT",
           "CMP": 3225.0,
           "30 DMA": 3207.65,
@@ -397,7 +397,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "SOLARINDS",
           "CMP": 20025.0,
           "30 DMA": 19326.07,
@@ -412,7 +412,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "HDFCBANK",
           "CMP": 867.65,
           "30 DMA": 815.03,
@@ -427,7 +427,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "NAUKRI",
           "CMP": 1275.0,
           "30 DMA": 1202.01,
@@ -442,7 +442,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "BHEL",
           "CMP": 433.75,
           "30 DMA": 425.4,
@@ -457,7 +457,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "TCS",
           "CMP": 2646.6,
           "30 DMA": 2514.8,
@@ -472,7 +472,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "RBLBANK",
           "CMP": 416.0,
           "30 DMA": 387.88,
@@ -487,7 +487,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "LODHA",
           "CMP": 1205.7,
           "30 DMA": 1188.42,
@@ -502,7 +502,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "BSE",
           "CMP": 4085.0,
           "30 DMA": 3870.62,
@@ -517,7 +517,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "BANKBARODA",
           "CMP": 300.75,
           "30 DMA": 272.4,
@@ -532,7 +532,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "PERSISTENT",
           "CMP": 6361.0,
           "30 DMA": 6138.35,
@@ -547,7 +547,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "HCLTECH",
           "CMP": 1536.1,
           "30 DMA": 1426.19,
@@ -562,7 +562,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "FORCEMOT",
           "CMP": 24620.0,
           "30 DMA": 20521.1,
@@ -594,7 +594,7 @@
       ],
       "rows": [
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "ZYDUSLIFE",
           "CMP": 1254.9,
           "Monthly RSI": 71.3,
