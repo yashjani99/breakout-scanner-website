@@ -1,7 +1,7 @@
 {
   "market": "Netherlands (Euronext Amsterdam)",
   "currency": "EUR",
-  "generated_at": "2026-12-13T06:48:59.156383+00:00",
+  "generated_at": "2026-12-14T07:00:08.807848+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "AD",
           "CMP": 36.16,
           "30 DMA": 35.04,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "13-12-2026",
+          "Date": "14-12-2026",
           "Stock": "KPN",
           "CMP": 4.53,
           "30 DMA": 4.4,
