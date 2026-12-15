@@ -1,7 +1,7 @@
 {
   "market": "Switzerland (SIX)",
   "currency": "CHF",
-  "generated_at": "2026-12-14T07:00:24.326392+00:00",
+  "generated_at": "2026-12-15T13:15:40.523829+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,38 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "14-12-2026",
-          "Stock": "HOLN",
-          "CMP": 76.72,
-          "30 DMA": 74.99,
-          "50 DMA": 71.17,
-          "200 DMA": 70.92,
-          "200 DMA Dist %": 8.18,
-          "SL": 74.82,
-          "T1": 80.52,
-          "T2": 82.42,
-          "T3": 86.22,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "14-12-2026",
-          "Stock": "SIKA",
-          "CMP": 191.95,
-          "30 DMA": 190.13,
-          "50 DMA": 185.39,
-          "200 DMA": 166.97,
-          "200 DMA Dist %": 14.96,
-          "SL": 185.2,
-          "T1": 205.45,
-          "T2": 212.2,
-          "T3": 225.7,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
