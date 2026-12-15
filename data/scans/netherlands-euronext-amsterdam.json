@@ -1,7 +1,7 @@
 {
   "market": "Netherlands (Euronext Amsterdam)",
   "currency": "EUR",
-  "generated_at": "2026-12-14T07:00:08.807848+00:00",
+  "generated_at": "2026-12-15T13:15:25.614731+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,17 @@
       ],
       "rows": [
         {
-          "Date": "14-12-2026",
+          "Date": "15-12-2026",
           "Stock": "AD",
-          "CMP": 36.16,
-          "30 DMA": 35.04,
-          "50 DMA": 33.97,
-          "200 DMA": 35.16,
-          "200 DMA Dist %": 2.85,
+          "CMP": 36.22,
+          "30 DMA": 35.32,
+          "50 DMA": 34.16,
+          "200 DMA": 35.12,
+          "200 DMA Dist %": 3.12,
           "SL": 35.0,
-          "T1": 38.48,
-          "T2": 39.64,
-          "T3": 41.96,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "14-12-2026",
-          "Stock": "KPN",
-          "CMP": 4.53,
-          "30 DMA": 4.4,
-          "50 DMA": 4.26,
-          "200 DMA": 4.29,
-          "200 DMA Dist %": 5.6,
-          "SL": 4.34,
-          "T1": 4.92,
-          "T2": 5.11,
-          "T3": 5.5,
+          "T1": 38.66,
+          "T2": 39.88,
+          "T3": 42.32,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
