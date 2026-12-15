@@ -1,7 +1,7 @@
 {
   "market": "Australia (ASX)",
   "currency": "AUD",
-  "generated_at": "2026-12-13T22:01:26.474990+00:00",
+  "generated_at": "2026-12-15T02:22:53.409006+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,17 @@
       ],
       "rows": [
         {
-          "Date": "13-12-2026",
+          "Date": "15-12-2026",
           "Stock": "TLS",
-          "CMP": 5.24,
-          "30 DMA": 5.16,
-          "50 DMA": 5.02,
+          "CMP": 5.26,
+          "30 DMA": 5.17,
+          "50 DMA": 5.04,
           "200 DMA": 5.0,
-          "200 DMA Dist %": 4.84,
+          "200 DMA Dist %": 5.1,
           "SL": 5.12,
-          "T1": 5.47,
-          "T2": 5.58,
-          "T3": 5.81,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "13-12-2026",
-          "Stock": "WDS",
-          "CMP": 33.22,
-          "30 DMA": 31.71,
-          "50 DMA": 32.13,
-          "200 DMA": 31.29,
-          "200 DMA Dist %": 6.17,
-          "SL": 31.32,
-          "T1": 37.02,
-          "T2": 38.92,
-          "T3": 42.72,
+          "T1": 5.52,
+          "T2": 5.65,
+          "T3": 5.91,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -67,20 +52,7 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "13-12-2026",
-          "Stock": "STO",
-          "CMP": 9.45,
-          "Monthly RSI": 72.2,
-          "Weekly RSI": 64.9,
-          "Signal Date": "26-11-2026",
-          "Entry": 8.65,
-          "SL": 8.36,
-          "T1 (RSI 60 Est.)": 9.74,
-          "Action": "RSI 5-Star Setup"
-        }
-      ]
+      "rows": []
     },
     "confluence": {
       "label": "Confluence (Both)",
