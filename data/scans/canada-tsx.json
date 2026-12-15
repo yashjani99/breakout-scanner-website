@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2026-12-14T09:39:03.847659+00:00",
+  "generated_at": "2026-12-15T15:37:11.127317+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,32 @@
       ],
       "rows": [
         {
-          "Date": "14-12-2026",
+          "Date": "15-12-2026",
           "Stock": "TRP",
-          "CMP": 92.17,
-          "30 DMA": 91.36,
-          "50 DMA": 89.51,
-          "200 DMA": 88.93,
-          "200 DMA Dist %": 3.64,
-          "SL": 90.27,
-          "T1": 95.97,
-          "T2": 97.87,
-          "T3": 101.67,
+          "CMP": 93.14,
+          "30 DMA": 91.63,
+          "50 DMA": 89.85,
+          "200 DMA": 89.0,
+          "200 DMA Dist %": 4.65,
+          "SL": 92.07,
+          "T1": 95.28,
+          "T2": 96.35,
+          "T3": 98.49,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         },
         {
-          "Date": "14-12-2026",
+          "Date": "15-12-2026",
           "Stock": "RCI-B",
-          "CMP": 52.19,
-          "30 DMA": 49.23,
-          "50 DMA": 47.15,
+          "CMP": 52.82,
+          "30 DMA": 49.67,
+          "50 DMA": 47.54,
           "200 DMA": 48.36,
-          "200 DMA Dist %": 7.92,
-          "SL": 49.02,
-          "T1": 58.54,
-          "T2": 61.71,
-          "T3": 68.06,
+          "200 DMA Dist %": 9.23,
+          "SL": 49.17,
+          "T1": 60.11,
+          "T2": 63.76,
+          "T3": 71.05,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -67,7 +67,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "15-12-2026",
+          "Stock": "SHOP",
+          "CMP": 246.02,
+          "Monthly RSI": 72.1,
+          "Weekly RSI": 61.7,
+          "Signal Date": "30-11-2026",
+          "Entry": 197.73,
+          "SL": 176.19,
+          "T1 (RSI 60 Est.)": 267.56,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
