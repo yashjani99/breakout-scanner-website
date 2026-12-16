@@ -1,7 +1,7 @@
 {
   "market": "Germany (XETRA)",
   "currency": "EUR",
-  "generated_at": "2026-12-15T13:06:52.628680+00:00",
+  "generated_at": "2026-12-16T07:50:10.372892+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,23 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "15-12-2026",
-          "Stock": "CON",
-          "CMP": 75.82,
-          "30 DMA": 72.39,
-          "50 DMA": 70.76,
-          "200 DMA": 68.43,
-          "200 DMA Dist %": 10.81,
-          "SL": 70.8,
-          "T1": 85.86,
-          "T2": 90.88,
-          "T3": 100.92,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -52,44 +36,7 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "15-12-2026",
-          "Stock": "BAYN",
-          "CMP": 56.36,
-          "Monthly RSI": 84.3,
-          "Weekly RSI": 63.4,
-          "Signal Date": "25-11-2026",
-          "Entry": 52.6,
-          "SL": 49.06,
-          "T1 (RSI 60 Est.)": 59.9,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "15-12-2026",
-          "Stock": "DB1",
-          "CMP": 312.8,
-          "Monthly RSI": 75.2,
-          "Weekly RSI": 62.2,
-          "Signal Date": "11-12-2026",
-          "Entry": 311.0,
-          "SL": 304.8,
-          "T1 (RSI 60 Est.)": 328.91,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "15-12-2026",
-          "Stock": "CON",
-          "CMP": 75.82,
-          "Monthly RSI": 72.2,
-          "Weekly RSI": 60.7,
-          "Signal Date": "25-11-2026",
-          "Entry": 70.5,
-          "SL": 67.94,
-          "T1 (RSI 60 Est.)": 78.38,
-          "Action": "RSI 5-Star Setup"
-        }
-      ]
+      "rows": []
     },
     "confluence": {
       "label": "Confluence (Both)",
@@ -111,26 +58,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "15-12-2026",
-          "Stock": "CON",
-          "CMP": 75.82,
-          "30 DMA": 72.39,
-          "50 DMA": 70.76,
-          "200 DMA": 68.43,
-          "200 DMA Dist %": 10.81,
-          "Monthly RSI": 72.2,
-          "Weekly RSI": 60.7,
-          "Signal Date": "25-11-2026",
-          "SL": 70.8,
-          "T1": 85.86,
-          "T2": 90.88,
-          "T3": 100.92,
-          "CAR Status": "Positive",
-          "Action": "Breakout + RSI 5-Star"
-        }
-      ]
+      "rows": []
     }
   }
 }
