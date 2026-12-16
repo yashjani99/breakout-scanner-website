@@ -1,7 +1,7 @@
 {
   "market": "Switzerland (SIX)",
   "currency": "CHF",
-  "generated_at": "2026-12-15T13:15:40.523829+00:00",
+  "generated_at": "2026-12-16T07:58:45.645411+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
