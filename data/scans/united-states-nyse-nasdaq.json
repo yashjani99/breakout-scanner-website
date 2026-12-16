@@ -1,7 +1,7 @@
 {
   "market": "United States (NYSE/NASDAQ)",
   "currency": "USD",
-  "generated_at": "2026-12-15T15:35:33.650205+00:00",
+  "generated_at": "2026-12-16T09:34:44.854177+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,23 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "15-12-2026",
-          "Stock": "MCD",
-          "CMP": 284.99,
-          "30 DMA": 277.42,
-          "50 DMA": 263.75,
-          "200 DMA": 272.7,
-          "200 DMA Dist %": 4.51,
-          "SL": 272.27,
-          "T1": 310.45,
-          "T2": 323.17,
-          "T3": 348.62,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
