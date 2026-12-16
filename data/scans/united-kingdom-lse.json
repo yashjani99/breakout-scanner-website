@@ -1,7 +1,7 @@
 {
   "market": "United Kingdom (LSE)",
   "currency": "GBP",
-  "generated_at": "2026-12-15T13:04:33.407195+00:00",
+  "generated_at": "2026-12-16T07:49:13.786234+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,83 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "15-12-2026",
-          "Stock": "GSK",
-          "CMP": 1950.0,
-          "30 DMA": 1924.72,
-          "50 DMA": 1889.51,
-          "200 DMA": 1929.48,
-          "200 DMA Dist %": 1.06,
-          "SL": 1904.0,
-          "T1": 2042.0,
-          "T2": 2088.0,
-          "T3": 2180.0,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "15-12-2026",
-          "Stock": "AZN",
-          "CMP": 14202.0,
-          "30 DMA": 14038.27,
-          "50 DMA": 13501.84,
-          "200 DMA": 13355.27,
-          "200 DMA Dist %": 6.34,
-          "SL": 14036.0,
-          "T1": 14534.0,
-          "T2": 14700.0,
-          "T3": 15032.0,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "15-12-2026",
-          "Stock": "ULVR",
-          "CMP": 5117.0,
-          "30 DMA": 5002.42,
-          "50 DMA": 4933.9,
-          "200 DMA": 4620.96,
-          "200 DMA Dist %": 10.73,
-          "SL": 4977.5,
-          "T1": 5396.0,
-          "T2": 5535.5,
-          "T3": 5814.5,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "15-12-2026",
-          "Stock": "EXPN",
-          "CMP": 3214.0,
-          "30 DMA": 3060.03,
-          "50 DMA": 2979.46,
-          "200 DMA": 2767.08,
-          "200 DMA Dist %": 16.15,
-          "SL": 3093.0,
-          "T1": 3456.0,
-          "T2": 3577.0,
-          "T3": 3819.0,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        },
-        {
-          "Date": "15-12-2026",
-          "Stock": "REL",
-          "CMP": 3243.0,
-          "30 DMA": 3096.77,
-          "50 DMA": 3010.26,
-          "200 DMA": 2651.66,
-          "200 DMA Dist %": 22.3,
-          "SL": 3050.0,
-          "T1": 3629.0,
-          "T2": 3822.0,
-          "T3": 4208.0,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -112,20 +36,7 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "15-12-2026",
-          "Stock": "TSCO",
-          "CMP": 547.4,
-          "Monthly RSI": 69.5,
-          "Weekly RSI": 63.9,
-          "Signal Date": "30-11-2026",
-          "Entry": 544.8,
-          "SL": 534.6,
-          "T1 (RSI 60 Est.)": 565.2,
-          "Action": "RSI 5-Star Setup"
-        }
-      ]
+      "rows": []
     },
     "confluence": {
       "label": "Confluence (Both)",
