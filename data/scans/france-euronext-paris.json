@@ -1,7 +1,7 @@
 {
   "market": "France (Euronext Paris)",
   "currency": "EUR",
-  "generated_at": "2026-12-16T07:50:19.182215+00:00",
+  "generated_at": "2026-12-16T23:18:08.116859+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
