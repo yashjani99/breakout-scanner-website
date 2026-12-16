@@ -1,7 +1,7 @@
 {
   "market": "United Kingdom (LSE)",
   "currency": "GBP",
-  "generated_at": "2026-12-16T07:49:13.786234+00:00",
+  "generated_at": "2026-12-16T23:17:02.672910+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,53 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "16-12-2026",
+          "Stock": "ULVR",
+          "CMP": 5066.0,
+          "30 DMA": 5004.75,
+          "50 DMA": 4942.25,
+          "200 DMA": 4620.59,
+          "200 DMA Dist %": 9.64,
+          "SL": 5011.0,
+          "T1": 5176.0,
+          "T2": 5231.0,
+          "T3": 5341.0,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "16-12-2026",
+          "Stock": "EXPN",
+          "CMP": 3115.0,
+          "30 DMA": 3058.5,
+          "50 DMA": 2989.58,
+          "200 DMA": 2768.95,
+          "200 DMA Dist %": 12.5,
+          "SL": 3094.0,
+          "T1": 3157.0,
+          "T2": 3178.0,
+          "T3": 3220.0,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "16-12-2026",
+          "Stock": "REL",
+          "CMP": 3206.0,
+          "30 DMA": 3100.77,
+          "50 DMA": 3021.84,
+          "200 DMA": 2654.79,
+          "200 DMA Dist %": 20.76,
+          "SL": 3067.8,
+          "T1": 3482.4,
+          "T2": 3620.59,
+          "T3": 3896.99,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
