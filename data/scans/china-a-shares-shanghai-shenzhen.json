@@ -1,7 +1,7 @@
 {
   "market": "China A-Shares (Shanghai/Shenzhen)",
   "currency": "CNY",
-  "generated_at": "2026-12-16T03:03:00.109038+00:00",
+  "generated_at": "2026-12-16T18:11:36.642188+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
