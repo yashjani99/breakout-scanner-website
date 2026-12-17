@@ -1,7 +1,7 @@
 {
   "market": "Australia (ASX)",
   "currency": "AUD",
-  "generated_at": "2026-12-16T17:27:25.112274+00:00",
+  "generated_at": "2026-12-17T13:35:36.566858+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
