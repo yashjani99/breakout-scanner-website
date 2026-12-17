@@ -1,7 +1,7 @@
 {
   "market": "Germany (XETRA)",
   "currency": "EUR",
-  "generated_at": "2026-12-16T23:18:07.143930+00:00",
+  "generated_at": "2026-12-17T20:53:00.555106+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,23 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "17-12-2026",
+          "Stock": "CON",
+          "CMP": 74.92,
+          "30 DMA": 72.72,
+          "50 DMA": 71.01,
+          "200 DMA": 68.58,
+          "200 DMA Dist %": 9.24,
+          "SL": 72.98,
+          "T1": 78.8,
+          "T2": 80.74,
+          "T3": 84.62,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
