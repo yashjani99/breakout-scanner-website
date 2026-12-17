@@ -1,7 +1,7 @@
 {
   "market": "Japan (Tokyo)",
   "currency": "JPY",
-  "generated_at": "2026-12-16T17:52:08.850945+00:00",
+  "generated_at": "2026-12-17T14:06:34.216568+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,38 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "17-12-2026",
+          "Stock": "9432",
+          "CMP": 173.1,
+          "30 DMA": 169.67,
+          "50 DMA": 171.16,
+          "200 DMA": 157.85,
+          "200 DMA Dist %": 9.66,
+          "SL": 165.0,
+          "T1": 189.3,
+          "T2": 197.4,
+          "T3": 213.6,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "17-12-2026",
+          "Stock": "6501",
+          "CMP": 5599.0,
+          "30 DMA": 5186.93,
+          "50 DMA": 5334.38,
+          "200 DMA": 5083.22,
+          "200 DMA Dist %": 10.15,
+          "SL": 5283.0,
+          "T1": 6231.0,
+          "T2": 6547.0,
+          "T3": 7179.0,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
