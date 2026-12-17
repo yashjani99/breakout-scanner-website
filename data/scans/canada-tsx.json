@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2026-12-16T09:36:02.868331+00:00",
+  "generated_at": "2026-12-17T01:53:45.434403+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,38 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "17-12-2026",
+          "Stock": "TRP",
+          "CMP": 91.97,
+          "30 DMA": 91.74,
+          "50 DMA": 89.96,
+          "200 DMA": 89.03,
+          "200 DMA Dist %": 3.31,
+          "SL": 91.25,
+          "T1": 93.41,
+          "T2": 94.13,
+          "T3": 95.57,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "17-12-2026",
+          "Stock": "RCI-B",
+          "CMP": 52.27,
+          "30 DMA": 49.81,
+          "50 DMA": 47.72,
+          "200 DMA": 48.35,
+          "200 DMA Dist %": 8.1,
+          "SL": 49.17,
+          "T1": 58.46,
+          "T2": 61.56,
+          "T3": 67.75,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -36,7 +67,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "17-12-2026",
+          "Stock": "SHOP",
+          "CMP": 243.73,
+          "Monthly RSI": 71.8,
+          "Weekly RSI": 61.2,
+          "Signal Date": "30-11-2026",
+          "Entry": 197.73,
+          "SL": 176.19,
+          "T1 (RSI 60 Est.)": 265.27,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
