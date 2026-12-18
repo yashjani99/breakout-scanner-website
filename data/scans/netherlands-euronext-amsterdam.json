@@ -1,7 +1,7 @@
 {
   "market": "Netherlands (Euronext Amsterdam)",
   "currency": "EUR",
-  "generated_at": "2026-12-17T21:05:55.750246+00:00",
+  "generated_at": "2026-12-18T21:02:49.370358+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,23 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "18-12-2026",
+          "Stock": "AD",
+          "CMP": 35.67,
+          "30 DMA": 35.41,
+          "50 DMA": 34.35,
+          "200 DMA": 35.06,
+          "200 DMA Dist %": 1.75,
+          "SL": 35.01,
+          "T1": 36.99,
+          "T2": 37.65,
+          "T3": 38.97,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -36,7 +52,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "18-12-2026",
+          "Stock": "PHIA",
+          "CMP": 26.79,
+          "Monthly RSI": 70.9,
+          "Weekly RSI": 60.6,
+          "Signal Date": "16-12-2026",
+          "Entry": 26.09,
+          "SL": 25.64,
+          "T1 (RSI 60 Est.)": 27.38,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
