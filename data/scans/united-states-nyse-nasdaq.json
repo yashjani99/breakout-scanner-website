@@ -1,7 +1,7 @@
 {
   "market": "United States (NYSE/NASDAQ)",
   "currency": "USD",
-  "generated_at": "2026-12-17T01:52:54.517279+00:00",
+  "generated_at": "2026-12-18T00:54:39.499065+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,38 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "18-12-2026",
+          "Stock": "MCD",
+          "CMP": 279.68,
+          "30 DMA": 277.98,
+          "50 DMA": 265.68,
+          "200 DMA": 272.24,
+          "200 DMA Dist %": 2.73,
+          "SL": 274.8,
+          "T1": 289.44,
+          "T2": 294.32,
+          "T3": 304.08,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "18-12-2026",
+          "Stock": "CSCO",
+          "CMP": 125.22,
+          "30 DMA": 104.11,
+          "50 DMA": 106.06,
+          "200 DMA": 104.83,
+          "200 DMA Dist %": 19.45,
+          "SL": 107.21,
+          "T1": 161.24,
+          "T2": 179.25,
+          "T3": 215.27,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -36,7 +67,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "18-12-2026",
+          "Stock": "BRK-B",
+          "CMP": 566.62,
+          "Monthly RSI": 71.0,
+          "Weekly RSI": 61.7,
+          "Signal Date": "16-12-2026",
+          "Entry": 558.77,
+          "SL": 549.59,
+          "T1 (RSI 60 Est.)": 581.57,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
