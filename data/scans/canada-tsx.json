@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2026-12-18T00:56:36.919457+00:00",
+  "generated_at": "2026-12-19T00:50:25.995517+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,32 @@
       ],
       "rows": [
         {
-          "Date": "18-12-2026",
+          "Date": "19-12-2026",
           "Stock": "TRP",
-          "CMP": 93.04,
-          "30 DMA": 91.91,
-          "50 DMA": 90.14,
-          "200 DMA": 89.07,
-          "200 DMA Dist %": 4.46,
+          "CMP": 96.08,
+          "30 DMA": 92.2,
+          "50 DMA": 90.35,
+          "200 DMA": 89.12,
+          "200 DMA Dist %": 7.81,
           "SL": 91.25,
-          "T1": 96.62,
-          "T2": 98.41,
-          "T3": 101.99,
+          "T1": 105.74,
+          "T2": 110.57,
+          "T3": 120.23,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         },
         {
-          "Date": "18-12-2026",
+          "Date": "19-12-2026",
           "Stock": "RCI-B",
-          "CMP": 52.48,
-          "30 DMA": 49.99,
-          "50 DMA": 47.91,
+          "CMP": 53.75,
+          "30 DMA": 50.22,
+          "50 DMA": 48.11,
           "200 DMA": 48.35,
-          "200 DMA Dist %": 8.55,
-          "SL": 50.29,
-          "T1": 56.85,
-          "T2": 59.04,
-          "T3": 63.41,
+          "200 DMA Dist %": 11.17,
+          "SL": 51.35,
+          "T1": 58.55,
+          "T2": 60.95,
+          "T3": 65.75,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -69,15 +69,15 @@
       ],
       "rows": [
         {
-          "Date": "18-12-2026",
+          "Date": "19-12-2026",
           "Stock": "SHOP",
-          "CMP": 240.17,
-          "Monthly RSI": 71.4,
-          "Weekly RSI": 60.5,
+          "CMP": 239.01,
+          "Monthly RSI": 71.2,
+          "Weekly RSI": 60.2,
           "Signal Date": "30-11-2026",
           "Entry": 197.73,
           "SL": 176.19,
-          "T1 (RSI 60 Est.)": 261.71,
+          "T1 (RSI 60 Est.)": 260.55,
           "Action": "RSI 5-Star Setup"
         }
       ]
