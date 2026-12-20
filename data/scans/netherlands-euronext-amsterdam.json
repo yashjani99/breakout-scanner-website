@@ -1,7 +1,7 @@
 {
   "market": "Netherlands (Euronext Amsterdam)",
   "currency": "EUR",
-  "generated_at": "2026-12-19T20:11:30.791261+00:00",
+  "generated_at": "2026-12-20T20:32:05.755982+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "19-12-2026",
+          "Date": "20-12-2026",
           "Stock": "AD",
           "CMP": 35.67,
           "30 DMA": 35.41,
@@ -54,7 +54,7 @@
       ],
       "rows": [
         {
-          "Date": "19-12-2026",
+          "Date": "20-12-2026",
           "Stock": "PHIA",
           "CMP": 26.79,
           "Monthly RSI": 70.9,
