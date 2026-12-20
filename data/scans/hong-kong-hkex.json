@@ -1,7 +1,7 @@
 {
   "market": "Hong Kong (HKEX)",
   "currency": "HKD",
-  "generated_at": "2026-12-19T14:28:54.993650+00:00",
+  "generated_at": "2026-12-20T14:44:41.153700+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "19-12-2026",
+          "Date": "20-12-2026",
           "Stock": "9633",
           "CMP": 48.68,
           "30 DMA": 46.92,
