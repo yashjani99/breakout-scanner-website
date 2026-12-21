@@ -1,7 +1,7 @@
 {
   "market": "South Korea (KOSPI)",
   "currency": "KRW",
-  "generated_at": "2026-12-20T12:59:10.705615+00:00",
+  "generated_at": "2026-12-21T16:29:31.977435+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
