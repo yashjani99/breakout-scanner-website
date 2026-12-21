@@ -1,7 +1,7 @@
 {
   "market": "Germany (XETRA)",
   "currency": "EUR",
-  "generated_at": "2026-12-20T20:22:50.077644+00:00",
+  "generated_at": "2026-12-21T23:23:10.772208+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,23 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "20-12-2026",
-          "Stock": "CON",
-          "CMP": 75.7,
-          "30 DMA": 72.89,
-          "50 DMA": 71.14,
-          "200 DMA": 68.66,
-          "200 DMA Dist %": 10.26,
-          "SL": 72.98,
-          "T1": 81.14,
-          "T2": 83.86,
-          "T3": 89.3,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -52,44 +36,7 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "20-12-2026",
-          "Stock": "MUV2",
-          "CMP": 578.2,
-          "Monthly RSI": 70.3,
-          "Weekly RSI": 64.5,
-          "Signal Date": "17-12-2026",
-          "Entry": 573.4,
-          "SL": 555.4,
-          "T1 (RSI 60 Est.)": 609.4,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "20-12-2026",
-          "Stock": "DB1",
-          "CMP": 312.4,
-          "Monthly RSI": 75.0,
-          "Weekly RSI": 62.1,
-          "Signal Date": "17-12-2026",
-          "Entry": 311.1,
-          "SL": 302.8,
-          "T1 (RSI 60 Est.)": 327.7,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "20-12-2026",
-          "Stock": "ALV",
-          "CMP": 463.1,
-          "Monthly RSI": 77.4,
-          "Weekly RSI": 60.5,
-          "Signal Date": "16-12-2026",
-          "Entry": 453.8,
-          "SL": 446.2,
-          "T1 (RSI 60 Est.)": 471.74,
-          "Action": "RSI 5-Star Setup"
-        }
-      ]
+      "rows": []
     },
     "confluence": {
       "label": "Confluence (Both)",
