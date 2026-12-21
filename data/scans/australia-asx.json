@@ -1,7 +1,7 @@
 {
   "market": "Australia (ASX)",
   "currency": "AUD",
-  "generated_at": "2026-12-20T12:43:32.851982+00:00",
+  "generated_at": "2026-12-21T15:54:55.413728+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -36,7 +36,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "21-12-2026",
+          "Stock": "SUN",
+          "CMP": 20.83,
+          "Monthly RSI": 72.0,
+          "Weekly RSI": 61.5,
+          "Signal Date": "17-12-2026",
+          "Entry": 20.82,
+          "SL": 20.29,
+          "T1 (RSI 60 Est.)": 21.88,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
