@@ -1,7 +1,7 @@
 {
   "market": "United States (NYSE/NASDAQ)",
   "currency": "USD",
-  "generated_at": "2026-12-19T23:57:42.978392+00:00",
+  "generated_at": "2026-12-21T00:36:09.532265+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "19-12-2026",
+          "Date": "21-12-2026",
           "Stock": "MCD",
           "CMP": 282.6,
           "30 DMA": 278.2,
@@ -54,7 +54,7 @@
       ],
       "rows": [
         {
-          "Date": "19-12-2026",
+          "Date": "21-12-2026",
           "Stock": "MA",
           "CMP": 654.8,
           "Monthly RSI": 72.4,
@@ -66,7 +66,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "19-12-2026",
+          "Date": "21-12-2026",
           "Stock": "BRK-B",
           "CMP": 576.17,
           "Monthly RSI": 73.3,
@@ -78,7 +78,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "19-12-2026",
+          "Date": "21-12-2026",
           "Stock": "COST",
           "CMP": 1041.02,
           "Monthly RSI": 69.4,
