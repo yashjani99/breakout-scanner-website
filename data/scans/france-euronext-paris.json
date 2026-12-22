@@ -1,7 +1,7 @@
 {
   "market": "France (Euronext Paris)",
   "currency": "EUR",
-  "generated_at": "2026-12-21T23:22:58.137112+00:00",
+  "generated_at": "2026-12-22T21:46:04.861887+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,68 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "22-12-2026",
+          "Stock": "ENGI",
+          "CMP": 26.23,
+          "30 DMA": 25.48,
+          "50 DMA": 24.69,
+          "200 DMA": 25.72,
+          "200 DMA Dist %": 1.98,
+          "SL": 25.66,
+          "T1": 27.37,
+          "T2": 27.94,
+          "T3": 29.08,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "22-12-2026",
+          "Stock": "VIE",
+          "CMP": 35.62,
+          "30 DMA": 35.26,
+          "50 DMA": 34.28,
+          "200 DMA": 33.94,
+          "200 DMA Dist %": 4.96,
+          "SL": 35.04,
+          "T1": 36.78,
+          "T2": 37.36,
+          "T3": 38.52,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "22-12-2026",
+          "Stock": "ORA",
+          "CMP": 17.03,
+          "30 DMA": 15.51,
+          "50 DMA": 15.01,
+          "200 DMA": 15.84,
+          "200 DMA Dist %": 7.56,
+          "SL": 15.45,
+          "T1": 20.2,
+          "T2": 21.79,
+          "T3": 24.96,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "22-12-2026",
+          "Stock": "CAP",
+          "CMP": 127.45,
+          "30 DMA": 123.33,
+          "50 DMA": 123.78,
+          "200 DMA": 106.43,
+          "200 DMA Dist %": 19.75,
+          "SL": 119.05,
+          "T1": 144.25,
+          "T2": 152.65,
+          "T3": 169.45,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -36,7 +97,20 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "22-12-2026",
+          "Stock": "CAP",
+          "CMP": 127.45,
+          "Monthly RSI": 65.4,
+          "Weekly RSI": 61.8,
+          "Signal Date": "16-12-2026",
+          "Entry": 123.3,
+          "SL": 119.05,
+          "T1 (RSI 60 Est.)": 131.8,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
@@ -58,7 +132,26 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "22-12-2026",
+          "Stock": "CAP",
+          "CMP": 127.45,
+          "30 DMA": 123.33,
+          "50 DMA": 123.78,
+          "200 DMA": 106.43,
+          "200 DMA Dist %": 19.75,
+          "Monthly RSI": 65.4,
+          "Weekly RSI": 61.8,
+          "Signal Date": "16-12-2026",
+          "SL": 119.05,
+          "T1": 144.25,
+          "T2": 152.65,
+          "T3": 169.45,
+          "CAR Status": "Positive",
+          "Action": "Breakout + RSI 5-Star"
+        }
+      ]
     }
   }
 }
