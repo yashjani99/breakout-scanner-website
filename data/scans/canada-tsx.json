@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2026-12-21T00:38:53.188784+00:00",
+  "generated_at": "2026-12-22T02:50:15.731342+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,32 @@
       ],
       "rows": [
         {
-          "Date": "21-12-2026",
+          "Date": "22-12-2026",
           "Stock": "TRP",
-          "CMP": 96.08,
-          "30 DMA": 92.2,
-          "50 DMA": 90.35,
-          "200 DMA": 89.12,
-          "200 DMA Dist %": 7.81,
+          "CMP": 96.93,
+          "30 DMA": 92.47,
+          "50 DMA": 90.58,
+          "200 DMA": 89.19,
+          "200 DMA Dist %": 8.68,
           "SL": 91.25,
-          "T1": 105.74,
-          "T2": 110.57,
-          "T3": 120.23,
+          "T1": 108.29,
+          "T2": 113.97,
+          "T3": 125.33,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         },
         {
-          "Date": "21-12-2026",
+          "Date": "22-12-2026",
           "Stock": "RCI-B",
-          "CMP": 53.75,
-          "30 DMA": 50.22,
-          "50 DMA": 48.11,
+          "CMP": 53.71,
+          "30 DMA": 50.46,
+          "50 DMA": 48.34,
           "200 DMA": 48.35,
-          "200 DMA Dist %": 11.17,
+          "200 DMA Dist %": 11.08,
           "SL": 51.35,
-          "T1": 58.55,
-          "T2": 60.95,
-          "T3": 65.75,
+          "T1": 58.43,
+          "T2": 60.79,
+          "T3": 65.51,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -67,20 +67,7 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "21-12-2026",
-          "Stock": "SHOP",
-          "CMP": 239.01,
-          "Monthly RSI": 71.2,
-          "Weekly RSI": 60.2,
-          "Signal Date": "30-11-2026",
-          "Entry": 197.73,
-          "SL": 176.19,
-          "T1 (RSI 60 Est.)": 260.55,
-          "Action": "RSI 5-Star Setup"
-        }
-      ]
+      "rows": []
     },
     "confluence": {
       "label": "Confluence (Both)",
