@@ -1,7 +1,7 @@
 {
   "market": "United States (NYSE/NASDAQ)",
   "currency": "USD",
-  "generated_at": "2026-12-21T00:36:09.532265+00:00",
+  "generated_at": "2026-12-22T02:49:22.556391+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,17 +22,17 @@
       ],
       "rows": [
         {
-          "Date": "21-12-2026",
+          "Date": "22-12-2026",
           "Stock": "MCD",
-          "CMP": 282.6,
-          "30 DMA": 278.2,
-          "50 DMA": 266.63,
-          "200 DMA": 272.04,
-          "200 DMA Dist %": 3.88,
+          "CMP": 281.54,
+          "30 DMA": 278.43,
+          "50 DMA": 267.59,
+          "200 DMA": 271.85,
+          "200 DMA Dist %": 3.57,
           "SL": 274.8,
-          "T1": 298.2,
-          "T2": 306.0,
-          "T3": 321.6,
+          "T1": 295.02,
+          "T2": 301.76,
+          "T3": 315.24,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -54,11 +54,11 @@
       ],
       "rows": [
         {
-          "Date": "21-12-2026",
+          "Date": "22-12-2026",
           "Stock": "MA",
-          "CMP": 654.8,
-          "Monthly RSI": 72.4,
-          "Weekly RSI": 64.3,
+          "CMP": 658.99,
+          "Monthly RSI": 73.2,
+          "Weekly RSI": 65.1,
           "Signal Date": "16-12-2026",
           "Entry": 647.12,
           "SL": 631.25,
@@ -66,27 +66,15 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "21-12-2026",
+          "Date": "22-12-2026",
           "Stock": "BRK-B",
-          "CMP": 576.17,
-          "Monthly RSI": 73.3,
-          "Weekly RSI": 64.0,
+          "CMP": 577.74,
+          "Monthly RSI": 73.5,
+          "Weekly RSI": 64.4,
           "Signal Date": "16-12-2026",
           "Entry": 558.77,
           "SL": 549.59,
-          "T1 (RSI 60 Est.)": 585.35,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "21-12-2026",
-          "Stock": "COST",
-          "CMP": 1041.02,
-          "Monthly RSI": 69.4,
-          "Weekly RSI": 60.2,
-          "Signal Date": "17-12-2026",
-          "Entry": 1020.7,
-          "SL": 997.06,
-          "T1 (RSI 60 Est.)": 1087.93,
+          "T1 (RSI 60 Est.)": 586.92,
           "Action": "RSI 5-Star Setup"
         }
       ]
