@@ -1,7 +1,7 @@
 {
   "market": "China A-Shares (Shanghai/Shenzhen)",
   "currency": "CNY",
-  "generated_at": "2026-12-22T15:12:24.776833+00:00",
+  "generated_at": "2026-12-23T15:01:36.833898+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -36,7 +36,32 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "23-12-2026",
+          "Stock": "600036",
+          "CMP": 43.92,
+          "Monthly RSI": 68.5,
+          "Weekly RSI": 63.8,
+          "Signal Date": "16-12-2026",
+          "Entry": 42.49,
+          "SL": 41.43,
+          "T1 (RSI 60 Est.)": 44.98,
+          "Action": "RSI 5-Star Setup"
+        },
+        {
+          "Date": "23-12-2026",
+          "Stock": "601398",
+          "CMP": 8.81,
+          "Monthly RSI": 72.9,
+          "Weekly RSI": 60.1,
+          "Signal Date": "21-12-2026",
+          "Entry": 8.75,
+          "SL": 8.56,
+          "T1 (RSI 60 Est.)": 9.13,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
