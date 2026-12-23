@@ -1,7 +1,7 @@
 {
   "market": "Netherlands (Euronext Amsterdam)",
   "currency": "EUR",
-  "generated_at": "2026-12-22T21:52:25.199701+00:00",
+  "generated_at": "2026-12-23T21:53:30.620883+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,17 +22,17 @@
       ],
       "rows": [
         {
-          "Date": "22-12-2026",
+          "Date": "23-12-2026",
           "Stock": "AD",
-          "CMP": 35.97,
-          "30 DMA": 35.5,
-          "50 DMA": 34.53,
-          "200 DMA": 35.02,
-          "200 DMA Dist %": 2.72,
+          "CMP": 36.23,
+          "30 DMA": 35.53,
+          "50 DMA": 34.61,
+          "200 DMA": 34.99,
+          "200 DMA Dist %": 3.53,
           "SL": 35.01,
-          "T1": 37.89,
-          "T2": 38.85,
-          "T3": 40.77,
+          "T1": 38.67,
+          "T2": 39.89,
+          "T3": 42.33,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -54,27 +54,27 @@
       ],
       "rows": [
         {
-          "Date": "22-12-2026",
+          "Date": "23-12-2026",
           "Stock": "NN",
-          "CMP": 82.98,
-          "Monthly RSI": 89.9,
-          "Weekly RSI": 62.1,
+          "CMP": 84.24,
+          "Monthly RSI": 90.3,
+          "Weekly RSI": 63.9,
           "Signal Date": "16-12-2026",
           "Entry": 77.98,
           "SL": 76.74,
-          "T1 (RSI 60 Est.)": 84.22,
+          "T1 (RSI 60 Est.)": 85.48,
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "22-12-2026",
+          "Date": "23-12-2026",
           "Stock": "PHIA",
-          "CMP": 26.88,
-          "Monthly RSI": 71.2,
-          "Weekly RSI": 61.0,
+          "CMP": 26.98,
+          "Monthly RSI": 71.6,
+          "Weekly RSI": 61.3,
           "Signal Date": "16-12-2026",
           "Entry": 26.09,
           "SL": 25.64,
-          "T1 (RSI 60 Est.)": 27.33,
+          "T1 (RSI 60 Est.)": 27.43,
           "Action": "RSI 5-Star Setup"
         }
       ]
