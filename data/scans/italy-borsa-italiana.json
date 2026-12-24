@@ -1,7 +1,7 @@
 {
   "market": "Italy (Borsa Italiana)",
   "currency": "EUR",
-  "generated_at": "2026-12-23T21:54:14.418470+00:00",
+  "generated_at": "2026-12-24T21:57:09.479335+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "23-12-2026",
+          "Date": "24-12-2026",
           "Stock": "G",
           "CMP": 45.91,
           "30 DMA": 44.26,
