@@ -1,7 +1,7 @@
 {
   "market": "Australia (ASX)",
   "currency": "AUD",
-  "generated_at": "2026-12-23T14:09:36.859602+00:00",
+  "generated_at": "2026-12-24T14:11:36.644880+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,32 +22,32 @@
       ],
       "rows": [
         {
-          "Date": "23-12-2026",
+          "Date": "24-12-2026",
           "Stock": "TLS",
-          "CMP": 5.29,
-          "30 DMA": 5.2,
-          "50 DMA": 5.09,
-          "200 DMA": 5.0,
-          "200 DMA Dist %": 5.71,
+          "CMP": 5.3,
+          "30 DMA": 5.21,
+          "50 DMA": 5.1,
+          "200 DMA": 5.01,
+          "200 DMA Dist %": 5.89,
           "SL": 5.07,
-          "T1": 5.73,
-          "T2": 5.95,
-          "T3": 6.39,
+          "T1": 5.76,
+          "T2": 5.99,
+          "T3": 6.45,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         },
         {
-          "Date": "23-12-2026",
+          "Date": "24-12-2026",
           "Stock": "COL",
-          "CMP": 24.02,
-          "30 DMA": 22.38,
+          "CMP": 24.29,
+          "30 DMA": 22.44,
           "50 DMA": 22.69,
-          "200 DMA": 22.63,
-          "200 DMA Dist %": 6.17,
+          "200 DMA": 22.64,
+          "200 DMA Dist %": 7.27,
           "SL": 22.02,
-          "T1": 28.02,
-          "T2": 30.02,
-          "T3": 34.02,
+          "T1": 28.83,
+          "T2": 31.1,
+          "T3": 35.64,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -69,15 +69,15 @@
       ],
       "rows": [
         {
-          "Date": "23-12-2026",
+          "Date": "24-12-2026",
           "Stock": "SUN",
-          "CMP": 21.63,
+          "CMP": 21.65,
           "Monthly RSI": 74.2,
-          "Weekly RSI": 65.9,
+          "Weekly RSI": 66.0,
           "Signal Date": "17-12-2026",
           "Entry": 20.82,
           "SL": 20.29,
-          "T1 (RSI 60 Est.)": 22.16,
+          "T1 (RSI 60 Est.)": 22.18,
           "Action": "RSI 5-Star Setup"
         }
       ]
