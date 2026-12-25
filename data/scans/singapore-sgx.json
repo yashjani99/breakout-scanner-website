@@ -1,7 +1,7 @@
 {
   "market": "Singapore (SGX)",
   "currency": "SGD",
-  "generated_at": "2026-12-24T16:43:18.030136+00:00",
+  "generated_at": "2026-12-25T16:44:54.397221+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,23 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "25-12-2026",
+          "Stock": "U96",
+          "CMP": 6.45,
+          "30 DMA": 5.83,
+          "50 DMA": 5.84,
+          "200 DMA": 5.96,
+          "200 DMA Dist %": 8.16,
+          "SL": 5.66,
+          "T1": 8.03,
+          "T2": 8.82,
+          "T3": 10.4,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
