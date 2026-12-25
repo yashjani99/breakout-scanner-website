@@ -1,7 +1,7 @@
 {
   "market": "United Kingdom (LSE)",
   "currency": "GBP",
-  "generated_at": "2026-12-24T21:42:55.148221+00:00",
+  "generated_at": "2026-12-25T21:43:18.899960+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "NG",
           "CMP": 1271.0,
           "30 DMA": 1255.34,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "VOD",
           "CMP": 127.05,
           "30 DMA": 113.16,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "ULVR",
           "CMP": 5111.0,
           "30 DMA": 5027.1,
@@ -67,7 +67,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "EXPN",
           "CMP": 3236.0,
           "30 DMA": 3093.4,
