@@ -1,7 +1,7 @@
 {
   "market": "Germany (XETRA)",
   "currency": "EUR",
-  "generated_at": "2026-12-24T21:45:32.923370+00:00",
+  "generated_at": "2026-12-25T21:47:08.463108+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "EOAN",
           "CMP": 19.21,
           "30 DMA": 19.0,
@@ -54,7 +54,7 @@
       ],
       "rows": [
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "MUV2",
           "CMP": 595.8,
           "Monthly RSI": 72.3,
@@ -66,7 +66,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "DB1",
           "CMP": 324.7,
           "Monthly RSI": 78.4,
@@ -78,7 +78,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "ALV",
           "CMP": 482.6,
           "Monthly RSI": 79.9,
@@ -90,7 +90,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "HEN3",
           "CMP": 86.56,
           "Monthly RSI": 61.1,
@@ -102,7 +102,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "FRE",
           "CMP": 52.12,
           "Monthly RSI": 73.8,
