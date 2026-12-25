@@ -1,7 +1,7 @@
 {
   "market": "France (Euronext Paris)",
   "currency": "EUR",
-  "generated_at": "2026-12-24T21:45:33.754532+00:00",
+  "generated_at": "2026-12-25T21:47:13.468333+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "ENGI",
           "CMP": 26.61,
           "30 DMA": 25.59,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "VIE",
           "CMP": 36.06,
           "30 DMA": 35.36,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "ORA",
           "CMP": 17.25,
           "30 DMA": 15.65,
@@ -67,7 +67,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "CAP",
           "CMP": 129.75,
           "30 DMA": 123.6,
@@ -99,7 +99,7 @@
       ],
       "rows": [
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "CAP",
           "CMP": 129.75,
           "Monthly RSI": 66.0,
@@ -134,7 +134,7 @@
       ],
       "rows": [
         {
-          "Date": "24-12-2026",
+          "Date": "25-12-2026",
           "Stock": "CAP",
           "CMP": 129.75,
           "30 DMA": 123.6,
