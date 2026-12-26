@@ -1,7 +1,7 @@
 {
   "market": "Singapore (SGX)",
   "currency": "SGD",
-  "generated_at": "2026-12-25T16:44:54.397221+00:00",
+  "generated_at": "2026-12-26T15:49:21.568860+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "25-12-2026",
+          "Date": "26-12-2026",
           "Stock": "U96",
           "CMP": 6.45,
           "30 DMA": 5.83,
