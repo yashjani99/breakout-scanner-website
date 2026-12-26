@@ -1,7 +1,7 @@
 {
   "market": "Brazil (B3)",
   "currency": "BRL",
-  "generated_at": "2026-12-26T00:20:01.313541+00:00",
+  "generated_at": "2026-12-26T23:50:31.493173+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
