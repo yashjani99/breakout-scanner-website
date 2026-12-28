@@ -1,7 +1,7 @@
 {
   "market": "China A-Shares (Shanghai/Shenzhen)",
   "currency": "CNY",
-  "generated_at": "2026-12-27T14:43:33.596456+00:00",
+  "generated_at": "2026-12-28T18:01:05.460499+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -36,68 +36,7 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "27-12-2026",
-          "Stock": "600900",
-          "CMP": 30.91,
-          "Monthly RSI": 60.4,
-          "Weekly RSI": 66.3,
-          "Signal Date": "21-12-2026",
-          "Entry": 30.43,
-          "SL": 29.98,
-          "T1 (RSI 60 Est.)": 31.36,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "27-12-2026",
-          "Stock": "600036",
-          "CMP": 44.09,
-          "Monthly RSI": 68.7,
-          "Weekly RSI": 64.4,
-          "Signal Date": "16-12-2026",
-          "Entry": 42.49,
-          "SL": 41.43,
-          "T1 (RSI 60 Est.)": 45.15,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "27-12-2026",
-          "Stock": "601288",
-          "CMP": 7.69,
-          "Monthly RSI": 66.0,
-          "Weekly RSI": 62.2,
-          "Signal Date": "21-12-2026",
-          "Entry": 7.41,
-          "SL": 7.16,
-          "T1 (RSI 60 Est.)": 7.94,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "27-12-2026",
-          "Stock": "601398",
-          "CMP": 8.96,
-          "Monthly RSI": 76.2,
-          "Weekly RSI": 62.1,
-          "Signal Date": "21-12-2026",
-          "Entry": 8.75,
-          "SL": 8.56,
-          "T1 (RSI 60 Est.)": 9.15,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "27-12-2026",
-          "Stock": "601988",
-          "CMP": 6.98,
-          "Monthly RSI": 74.1,
-          "Weekly RSI": 60.5,
-          "Signal Date": "22-12-2026",
-          "Entry": 6.83,
-          "SL": 6.67,
-          "T1 (RSI 60 Est.)": 7.17,
-          "Action": "RSI 5-Star Setup"
-        }
-      ]
+      "rows": []
     },
     "confluence": {
       "label": "Confluence (Both)",
