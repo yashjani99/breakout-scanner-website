@@ -1,7 +1,7 @@
 {
   "market": "Italy (Borsa Italiana)",
   "currency": "EUR",
-  "generated_at": "2026-12-27T21:23:59.632869+00:00",
+  "generated_at": "2026-12-29T01:00:07.102774+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,23 +20,7 @@
         "CAR Status",
         "Action"
       ],
-      "rows": [
-        {
-          "Date": "27-12-2026",
-          "Stock": "G",
-          "CMP": 45.91,
-          "30 DMA": 44.26,
-          "50 DMA": 43.8,
-          "200 DMA": 41.26,
-          "200 DMA Dist %": 11.27,
-          "SL": 43.35,
-          "T1": 51.03,
-          "T2": 53.59,
-          "T3": 58.71,
-          "CAR Status": "Positive",
-          "Action": "Positive Breakout"
-        }
-      ]
+      "rows": []
     },
     "rsi": {
       "label": "RSI 5-Star",
