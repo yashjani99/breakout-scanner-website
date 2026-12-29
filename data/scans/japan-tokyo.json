@@ -1,7 +1,7 @@
 {
   "market": "Japan (Tokyo)",
   "currency": "JPY",
-  "generated_at": "2026-12-28T17:37:57.091761+00:00",
+  "generated_at": "2026-12-29T15:42:20.118049+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
