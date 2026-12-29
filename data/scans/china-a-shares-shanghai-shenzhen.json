@@ -1,7 +1,7 @@
 {
   "market": "China A-Shares (Shanghai/Shenzhen)",
   "currency": "CNY",
-  "generated_at": "2026-12-28T18:01:05.460499+00:00",
+  "generated_at": "2026-12-29T15:54:23.878943+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -36,7 +36,68 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "29-12-2026",
+          "Stock": "600900",
+          "CMP": 31.02,
+          "Monthly RSI": 61.0,
+          "Weekly RSI": 67.0,
+          "Signal Date": "21-12-2026",
+          "Entry": 30.43,
+          "SL": 29.98,
+          "T1 (RSI 60 Est.)": 31.47,
+          "Action": "RSI 5-Star Setup"
+        },
+        {
+          "Date": "29-12-2026",
+          "Stock": "600036",
+          "CMP": 44.75,
+          "Monthly RSI": 69.6,
+          "Weekly RSI": 66.7,
+          "Signal Date": "16-12-2026",
+          "Entry": 42.49,
+          "SL": 41.43,
+          "T1 (RSI 60 Est.)": 45.81,
+          "Action": "RSI 5-Star Setup"
+        },
+        {
+          "Date": "29-12-2026",
+          "Stock": "601288",
+          "CMP": 7.74,
+          "Monthly RSI": 66.5,
+          "Weekly RSI": 63.0,
+          "Signal Date": "21-12-2026",
+          "Entry": 7.41,
+          "SL": 7.16,
+          "T1 (RSI 60 Est.)": 7.99,
+          "Action": "RSI 5-Star Setup"
+        },
+        {
+          "Date": "29-12-2026",
+          "Stock": "601398",
+          "CMP": 8.93,
+          "Monthly RSI": 75.5,
+          "Weekly RSI": 61.4,
+          "Signal Date": "21-12-2026",
+          "Entry": 8.75,
+          "SL": 8.56,
+          "T1 (RSI 60 Est.)": 9.13,
+          "Action": "RSI 5-Star Setup"
+        },
+        {
+          "Date": "29-12-2026",
+          "Stock": "601988",
+          "CMP": 6.97,
+          "Monthly RSI": 73.8,
+          "Weekly RSI": 60.2,
+          "Signal Date": "22-12-2026",
+          "Entry": 6.83,
+          "SL": 6.67,
+          "T1 (RSI 60 Est.)": 7.16,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
