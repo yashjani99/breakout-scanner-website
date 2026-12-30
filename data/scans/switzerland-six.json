@@ -1,7 +1,7 @@
 {
   "market": "Switzerland (SIX)",
   "currency": "CHF",
-  "generated_at": "2026-12-29T22:40:23.967648+00:00",
+  "generated_at": "2026-12-30T22:44:25.877421+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -38,11 +38,11 @@
       ],
       "rows": [
         {
-          "Date": "29-12-2026",
+          "Date": "30-12-2026",
           "Stock": "SREN",
-          "CMP": 153.35,
-          "Monthly RSI": 72.7,
-          "Weekly RSI": 62.0,
+          "CMP": 152.4,
+          "Monthly RSI": 71.9,
+          "Weekly RSI": 61.2,
           "Signal Date": "17-12-2026",
           "Entry": 148.2,
           "SL": 141.75,
