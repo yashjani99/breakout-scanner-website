@@ -1,7 +1,7 @@
 {
   "market": "Australia (ASX)",
   "currency": "AUD",
-  "generated_at": "2026-12-30T14:36:02.467612+00:00",
+  "generated_at": "2026-12-31T14:47:22.810310+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,17 +22,32 @@
       ],
       "rows": [
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "TLS",
-          "CMP": 5.35,
+          "CMP": 5.26,
           "30 DMA": 5.22,
-          "50 DMA": 5.13,
+          "50 DMA": 5.14,
           "200 DMA": 5.01,
-          "200 DMA Dist %": 6.85,
+          "200 DMA Dist %": 5.04,
           "SL": 5.07,
-          "T1": 5.91,
-          "T2": 6.19,
-          "T3": 6.75,
+          "T1": 5.64,
+          "T2": 5.83,
+          "T3": 6.21,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "31-12-2026",
+          "Stock": "WDS",
+          "CMP": 33.69,
+          "30 DMA": 32.21,
+          "50 DMA": 32.11,
+          "200 DMA": 31.42,
+          "200 DMA Dist %": 7.24,
+          "SL": 31.05,
+          "T1": 38.97,
+          "T2": 41.61,
+          "T3": 46.89,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -54,15 +69,15 @@
       ],
       "rows": [
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "SUN",
-          "CMP": 22.05,
-          "Monthly RSI": 74.9,
-          "Weekly RSI": 68.0,
+          "CMP": 21.61,
+          "Monthly RSI": 74.2,
+          "Weekly RSI": 65.6,
           "Signal Date": "17-12-2026",
           "Entry": 20.82,
           "SL": 20.29,
-          "T1 (RSI 60 Est.)": 22.58,
+          "T1 (RSI 60 Est.)": 22.14,
           "Action": "RSI 5-Star Setup"
         }
       ]
