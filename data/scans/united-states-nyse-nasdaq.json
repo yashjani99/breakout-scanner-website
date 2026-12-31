@@ -1,7 +1,7 @@
 {
   "market": "United States (NYSE/NASDAQ)",
   "currency": "USD",
-  "generated_at": "2026-12-30T02:05:13.659686+00:00",
+  "generated_at": "2026-12-31T01:51:32.112450+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
