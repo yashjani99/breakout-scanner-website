@@ -1,7 +1,7 @@
 {
   "market": "Japan (Tokyo)",
   "currency": "JPY",
-  "generated_at": "2026-12-30T14:57:54.984254+00:00",
+  "generated_at": "2026-12-31T15:11:28.119472+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "8058",
           "CMP": 5283.0,
           "30 DMA": 5137.4,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "6902",
           "CMP": 2115.5,
           "30 DMA": 1982.85,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "7203",
           "CMP": 3627.0,
           "30 DMA": 3432.2,
@@ -67,7 +67,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "7974",
           "CMP": 9707.0,
           "30 DMA": 8932.03,
@@ -99,7 +99,7 @@
       ],
       "rows": [
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "4502",
           "CMP": 7078.0,
           "Monthly RSI": 82.4,
@@ -111,7 +111,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "7974",
           "CMP": 9707.0,
           "Monthly RSI": 61.4,
@@ -123,7 +123,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "6758",
           "CMP": 4284.0,
           "Monthly RSI": 61.5,
@@ -158,7 +158,7 @@
       ],
       "rows": [
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "7974",
           "CMP": 9707.0,
           "30 DMA": 8932.03,
