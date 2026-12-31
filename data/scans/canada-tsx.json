@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2026-12-30T02:06:29.558688+00:00",
+  "generated_at": "2026-12-31T01:52:22.553413+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -38,27 +38,27 @@
       ],
       "rows": [
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "L",
-          "CMP": 71.69,
-          "Monthly RSI": 64.6,
-          "Weekly RSI": 63.7,
+          "CMP": 71.23,
+          "Monthly RSI": 64.0,
+          "Weekly RSI": 62.4,
           "Signal Date": "21-12-2026",
           "Entry": 69.18,
           "SL": 68.11,
-          "T1 (RSI 60 Est.)": 72.76,
+          "T1 (RSI 60 Est.)": 72.3,
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "POW",
-          "CMP": 97.62,
-          "Monthly RSI": 78.4,
-          "Weekly RSI": 61.0,
+          "CMP": 97.17,
+          "Monthly RSI": 78.2,
+          "Weekly RSI": 60.5,
           "Signal Date": "15-12-2026",
           "Entry": 93.05,
           "SL": 91.06,
-          "T1 (RSI 60 Est.)": 99.61,
+          "T1 (RSI 60 Est.)": 99.16,
           "Action": "RSI 5-Star Setup"
         }
       ]
