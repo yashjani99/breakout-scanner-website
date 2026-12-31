@@ -1,7 +1,7 @@
 {
   "market": "Netherlands (Euronext Amsterdam)",
   "currency": "EUR",
-  "generated_at": "2026-12-30T22:44:14.000109+00:00",
+  "generated_at": "2026-12-31T22:36:58.647508+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,17 +22,32 @@
       ],
       "rows": [
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "AD",
-          "CMP": 36.51,
-          "30 DMA": 35.65,
-          "50 DMA": 34.92,
-          "200 DMA": 34.91,
-          "200 DMA Dist %": 4.58,
-          "SL": 35.01,
-          "T1": 39.51,
-          "T2": 41.01,
-          "T3": 44.01,
+          "CMP": 36.41,
+          "30 DMA": 35.7,
+          "50 DMA": 35.0,
+          "200 DMA": 34.9,
+          "200 DMA Dist %": 4.34,
+          "SL": 35.03,
+          "T1": 39.17,
+          "T2": 40.55,
+          "T3": 43.31,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "31-12-2026",
+          "Stock": "PHIA",
+          "CMP": 27.03,
+          "30 DMA": 26.88,
+          "50 DMA": 26.51,
+          "200 DMA": 23.73,
+          "200 DMA Dist %": 13.92,
+          "SL": 26.01,
+          "T1": 29.07,
+          "T2": 30.09,
+          "T3": 32.13,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -54,27 +69,27 @@
       ],
       "rows": [
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "NN",
-          "CMP": 85.3,
+          "CMP": 85.18,
           "Monthly RSI": 90.6,
-          "Weekly RSI": 65.3,
+          "Weekly RSI": 65.2,
           "Signal Date": "16-12-2026",
           "Entry": 77.98,
           "SL": 76.74,
-          "T1 (RSI 60 Est.)": 86.54,
+          "T1 (RSI 60 Est.)": 86.42,
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "30-12-2026",
+          "Date": "31-12-2026",
           "Stock": "PHIA",
-          "CMP": 27.04,
-          "Monthly RSI": 71.8,
-          "Weekly RSI": 61.4,
+          "CMP": 27.03,
+          "Monthly RSI": 71.7,
+          "Weekly RSI": 61.3,
           "Signal Date": "16-12-2026",
           "Entry": 26.09,
           "SL": 25.64,
-          "T1 (RSI 60 Est.)": 27.49,
+          "T1 (RSI 60 Est.)": 27.48,
           "Action": "RSI 5-Star Setup"
         }
       ]
@@ -99,7 +114,26 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "31-12-2026",
+          "Stock": "PHIA",
+          "CMP": 27.03,
+          "30 DMA": 26.88,
+          "50 DMA": 26.51,
+          "200 DMA": 23.73,
+          "200 DMA Dist %": 13.92,
+          "Monthly RSI": 71.7,
+          "Weekly RSI": 61.3,
+          "Signal Date": "16-12-2026",
+          "SL": 26.01,
+          "T1": 29.07,
+          "T2": 30.09,
+          "T3": 32.13,
+          "CAR Status": "Positive",
+          "Action": "Breakout + RSI 5-Star"
+        }
+      ]
     }
   }
 }
