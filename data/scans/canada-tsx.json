@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2026-12-31T01:52:22.553413+00:00",
+  "generated_at": "2027-01-01T02:02:00.109907+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,53 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "01-01-2027",
+          "Stock": "BN",
+          "CMP": 60.0,
+          "30 DMA": 59.06,
+          "50 DMA": 58.09,
+          "200 DMA": 58.44,
+          "200 DMA Dist %": 2.67,
+          "SL": 57.65,
+          "T1": 64.7,
+          "T2": 67.05,
+          "T3": 71.75,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "01-01-2027",
+          "Stock": "ATD",
+          "CMP": 88.5,
+          "30 DMA": 85.19,
+          "50 DMA": 84.08,
+          "200 DMA": 82.8,
+          "200 DMA Dist %": 6.88,
+          "SL": 83.65,
+          "T1": 98.2,
+          "T2": 103.05,
+          "T3": 112.75,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "01-01-2027",
+          "Stock": "POW",
+          "CMP": 94.97,
+          "30 DMA": 94.59,
+          "50 DMA": 94.59,
+          "200 DMA": 86.7,
+          "200 DMA Dist %": 9.54,
+          "SL": 91.63,
+          "T1": 101.65,
+          "T2": 104.99,
+          "T3": 111.67,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -38,27 +84,15 @@
       ],
       "rows": [
         {
-          "Date": "31-12-2026",
+          "Date": "01-01-2027",
           "Stock": "L",
-          "CMP": 71.23,
-          "Monthly RSI": 64.0,
-          "Weekly RSI": 62.4,
+          "CMP": 70.6,
+          "Monthly RSI": 63.1,
+          "Weekly RSI": 60.3,
           "Signal Date": "21-12-2026",
           "Entry": 69.18,
           "SL": 68.11,
-          "T1 (RSI 60 Est.)": 72.3,
-          "Action": "RSI 5-Star Setup"
-        },
-        {
-          "Date": "31-12-2026",
-          "Stock": "POW",
-          "CMP": 97.17,
-          "Monthly RSI": 78.2,
-          "Weekly RSI": 60.5,
-          "Signal Date": "15-12-2026",
-          "Entry": 93.05,
-          "SL": 91.06,
-          "T1 (RSI 60 Est.)": 99.16,
+          "T1 (RSI 60 Est.)": 72.12,
           "Action": "RSI 5-Star Setup"
         }
       ]
