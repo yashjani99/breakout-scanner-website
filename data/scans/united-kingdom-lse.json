@@ -1,7 +1,7 @@
 {
   "market": "United Kingdom (LSE)",
   "currency": "GBP",
-  "generated_at": "2026-12-31T22:22:14.625133+00:00",
+  "generated_at": "2027-01-01T22:29:29.997861+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "31-12-2026",
+          "Date": "01-01-2027",
           "Stock": "NG",
           "CMP": 1260.5,
           "30 DMA": 1254.54,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "31-12-2026",
+          "Date": "01-01-2027",
           "Stock": "BATS",
           "CMP": 4566.0,
           "30 DMA": 4524.37,
@@ -52,7 +52,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "31-12-2026",
+          "Date": "01-01-2027",
           "Stock": "VOD",
           "CMP": 126.4,
           "30 DMA": 114.1,
@@ -67,7 +67,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "31-12-2026",
+          "Date": "01-01-2027",
           "Stock": "ULVR",
           "CMP": 5074.0,
           "30 DMA": 5036.87,
@@ -82,7 +82,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "31-12-2026",
+          "Date": "01-01-2027",
           "Stock": "EXPN",
           "CMP": 3227.0,
           "30 DMA": 3126.37,
@@ -114,7 +114,7 @@
       ],
       "rows": [
         {
-          "Date": "31-12-2026",
+          "Date": "01-01-2027",
           "Stock": "SHEL",
           "CMP": 3924.0,
           "Monthly RSI": 71.5,
