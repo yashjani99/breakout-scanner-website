@@ -1,7 +1,7 @@
 {
   "market": "China A-Shares (Shanghai/Shenzhen)",
   "currency": "CNY",
-  "generated_at": "2026-12-31T15:34:32.219300+00:00",
+  "generated_at": "2027-01-01T15:57:23.759703+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -38,7 +38,7 @@
       ],
       "rows": [
         {
-          "Date": "31-12-2026",
+          "Date": "01-01-2027",
           "Stock": "600900",
           "CMP": 31.17,
           "Monthly RSI": 61.5,
@@ -50,7 +50,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "31-12-2026",
+          "Date": "01-01-2027",
           "Stock": "600036",
           "CMP": 44.85,
           "Monthly RSI": 69.8,
@@ -62,7 +62,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "31-12-2026",
+          "Date": "01-01-2027",
           "Stock": "601288",
           "CMP": 7.72,
           "Monthly RSI": 66.3,
@@ -74,7 +74,7 @@
           "Action": "RSI 5-Star Setup"
         },
         {
-          "Date": "31-12-2026",
+          "Date": "01-01-2027",
           "Stock": "601398",
           "CMP": 8.9,
           "Monthly RSI": 74.8,
