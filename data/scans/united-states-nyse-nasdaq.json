@@ -1,7 +1,7 @@
 {
   "market": "United States (NYSE/NASDAQ)",
   "currency": "USD",
-  "generated_at": "2027-01-01T02:00:03.795468+00:00",
+  "generated_at": "2027-01-02T02:08:24.423582+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -20,7 +20,68 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "02-01-2027",
+          "Stock": "MCD",
+          "CMP": 288.55,
+          "30 DMA": 281.43,
+          "50 DMA": 274.35,
+          "200 DMA": 270.7,
+          "200 DMA Dist %": 6.59,
+          "SL": 274.8,
+          "T1": 316.05,
+          "T2": 329.8,
+          "T3": 357.3,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "02-01-2027",
+          "Stock": "AMZN",
+          "CMP": 270.02,
+          "30 DMA": 260.26,
+          "50 DMA": 258.9,
+          "200 DMA": 252.12,
+          "200 DMA Dist %": 7.1,
+          "SL": 253.87,
+          "T1": 302.32,
+          "T2": 318.47,
+          "T3": 350.77,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "02-01-2027",
+          "Stock": "META",
+          "CMP": 703.13,
+          "30 DMA": 662.12,
+          "50 DMA": 648.82,
+          "200 DMA": 630.53,
+          "200 DMA Dist %": 11.51,
+          "SL": 687.5,
+          "T1": 734.39,
+          "T2": 750.02,
+          "T3": 781.28,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        },
+        {
+          "Date": "02-01-2027",
+          "Stock": "BRK-B",
+          "CMP": 587.01,
+          "30 DMA": 575.54,
+          "50 DMA": 571.11,
+          "200 DMA": 513.36,
+          "200 DMA Dist %": 14.35,
+          "SL": 555.01,
+          "T1": 651.01,
+          "T2": 683.01,
+          "T3": 747.01,
+          "CAR Status": "Positive",
+          "Action": "Positive Breakout"
+        }
+      ]
     },
     "rsi": {
       "label": "RSI 5-Star",
@@ -36,7 +97,44 @@
         "T1 (RSI 60 Est.)",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "02-01-2027",
+          "Stock": "BRK-B",
+          "CMP": 587.01,
+          "Monthly RSI": 80.3,
+          "Weekly RSI": 66.3,
+          "Signal Date": "16-12-2026",
+          "Entry": 558.77,
+          "SL": 549.59,
+          "T1 (RSI 60 Est.)": 596.19,
+          "Action": "RSI 5-Star Setup"
+        },
+        {
+          "Date": "02-01-2027",
+          "Stock": "MA",
+          "CMP": 663.6,
+          "Monthly RSI": 72.5,
+          "Weekly RSI": 62.6,
+          "Signal Date": "16-12-2026",
+          "Entry": 647.12,
+          "SL": 631.25,
+          "T1 (RSI 60 Est.)": 684.27,
+          "Action": "RSI 5-Star Setup"
+        },
+        {
+          "Date": "02-01-2027",
+          "Stock": "COST",
+          "CMP": 1051.37,
+          "Monthly RSI": 71.2,
+          "Weekly RSI": 61.6,
+          "Signal Date": "21-12-2026",
+          "Entry": 1037.8,
+          "SL": 997.06,
+          "T1 (RSI 60 Est.)": 1119.28,
+          "Action": "RSI 5-Star Setup"
+        }
+      ]
     },
     "confluence": {
       "label": "Confluence (Both)",
@@ -58,7 +156,26 @@
         "CAR Status",
         "Action"
       ],
-      "rows": []
+      "rows": [
+        {
+          "Date": "02-01-2027",
+          "Stock": "BRK-B",
+          "CMP": 587.01,
+          "30 DMA": 575.54,
+          "50 DMA": 571.11,
+          "200 DMA": 513.36,
+          "200 DMA Dist %": 14.35,
+          "Monthly RSI": 80.3,
+          "Weekly RSI": 66.3,
+          "Signal Date": "16-12-2026",
+          "SL": 555.01,
+          "T1": 651.01,
+          "T2": 683.01,
+          "T3": 747.01,
+          "CAR Status": "Positive",
+          "Action": "Breakout + RSI 5-Star"
+        }
+      ]
     }
   }
 }
