@@ -1,7 +1,7 @@
 {
   "market": "Canada (TSX)",
   "currency": "CAD",
-  "generated_at": "2027-01-01T02:02:00.109907+00:00",
+  "generated_at": "2027-01-02T02:09:23.461422+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "01-01-2027",
+          "Date": "02-01-2027",
           "Stock": "BN",
           "CMP": 60.0,
           "30 DMA": 59.06,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "01-01-2027",
+          "Date": "02-01-2027",
           "Stock": "ATD",
           "CMP": 88.5,
           "30 DMA": 85.19,
@@ -52,17 +52,17 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "01-01-2027",
+          "Date": "02-01-2027",
           "Stock": "POW",
           "CMP": 94.97,
-          "30 DMA": 94.59,
-          "50 DMA": 94.59,
-          "200 DMA": 86.7,
-          "200 DMA Dist %": 9.54,
-          "SL": 91.63,
-          "T1": 101.65,
-          "T2": 104.99,
-          "T3": 111.67,
+          "30 DMA": 93.96,
+          "50 DMA": 93.95,
+          "200 DMA": 86.11,
+          "200 DMA Dist %": 10.29,
+          "SL": 91.0,
+          "T1": 102.91,
+          "T2": 106.88,
+          "T3": 114.82,
           "CAR Status": "Positive",
           "Action": "Positive Breakout"
         }
@@ -84,7 +84,7 @@
       ],
       "rows": [
         {
-          "Date": "01-01-2027",
+          "Date": "02-01-2027",
           "Stock": "L",
           "CMP": 70.6,
           "Monthly RSI": 63.1,
