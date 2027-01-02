@@ -1,7 +1,7 @@
 {
   "market": "Australia (ASX)",
   "currency": "AUD",
-  "generated_at": "2027-01-01T15:13:27.059573+00:00",
+  "generated_at": "2027-01-02T13:57:12.337225+00:00",
   "strategies": {
     "breakout": {
       "label": "Breakout (DMA + CAR)",
@@ -22,7 +22,7 @@
       ],
       "rows": [
         {
-          "Date": "01-01-2027",
+          "Date": "02-01-2027",
           "Stock": "TLS",
           "CMP": 5.26,
           "30 DMA": 5.22,
@@ -37,7 +37,7 @@
           "Action": "Positive Breakout"
         },
         {
-          "Date": "01-01-2027",
+          "Date": "02-01-2027",
           "Stock": "WDS",
           "CMP": 33.69,
           "30 DMA": 32.21,
@@ -69,7 +69,7 @@
       ],
       "rows": [
         {
-          "Date": "01-01-2027",
+          "Date": "02-01-2027",
           "Stock": "SUN",
           "CMP": 21.61,
           "Monthly RSI": 74.2,
